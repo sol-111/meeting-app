@@ -33,7 +33,9 @@ public enum LiveRecognizer {
     private static let log = AppLog.logger("LiveRecognizer")
 
     /// `SpeechTranscriber`（会議の言語の地域つきの識別子）。時刻つきで渡し（`bufferStartTime`）、時刻つきで受け取る（`audioTimeRange`）。
-    /// 流れを捨てる（タスクを止める）と認識も止める
+    /// 流れを捨てる（タスクを止める）と認識も止める。
+    /// 会議中の文字は速さを優先して `.fastResults` を付ける（話してから文字が出るまでの遅れを縮める。少し粗くなるが、
+    /// 会議の後に Whisper で確定版を作り直すので、残る文字起こしの質には効かない）
     public static let speechTranscriber: Recognize = { input, context in
         let (stream, continuation) = AsyncThrowingStream.makeStream(of: RecognitionUpdate.self)
         let task = Task {
@@ -59,7 +61,7 @@ public enum LiveRecognizer {
         let transcriber = SpeechTranscriber(
             locale: locale,
             transcriptionOptions: [],
-            reportingOptions: [.volatileResults],
+            reportingOptions: [.volatileResults, .fastResults],
             attributeOptions: [.audioTimeRange]
         )
         try await OnDeviceSpeech.prepare(transcriber, locale: locale) { log.info("認識モデルを入れる: \(locale.identifier, privacy: .public)") }
