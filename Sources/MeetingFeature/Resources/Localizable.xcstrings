@@ -1,0 +1,4956 @@
+{
+  "sourceLanguage": "ja",
+  "strings": {
+    "meeting.ask.collapse": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ask を畳む"
+          }
+        }
+      }
+    },
+    "meeting.ask.continue": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "続ける"
+          }
+        }
+      }
+    },
+    "meeting.ask.expand": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ask を出す"
+          }
+        }
+      }
+    },
+    "meeting.ask.liveEmpty": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "聞き逃したところや、いまの論点を聞けます。\n聞いたときだけ Claude を使います。"
+          }
+        }
+      }
+    },
+    "meeting.ask.livePlaceholder": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "いまの会議に質問する"
+          }
+        }
+      }
+    },
+    "meeting.ask.long": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3 時間たちました。録音を続けますか（5 分答えが無ければ止めます）"
+          }
+        }
+      }
+    },
+    "meeting.ask.silence": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "10 分間、音がありません。録音を続けますか（5 分答えが無ければ止めます）"
+          }
+        }
+      }
+    },
+    "meeting.ask.subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この会議について質問"
+          }
+        }
+      }
+    },
+    "meeting.ask.subtitleLive": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "いまの会議について質問"
+          }
+        }
+      }
+    },
+    "meeting.candidates": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "誤りの候補"
+          }
+        }
+      }
+    },
+    "meeting.candidates.correct": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正しい表記"
+          }
+        }
+      }
+    },
+    "meeting.candidates.empty": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "誤りの候補は見つかりませんでした"
+          }
+        }
+      }
+    },
+    "meeting.candidates.failed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "誤りの候補を探せませんでした"
+          }
+        }
+      }
+    },
+    "meeting.candidates.failed.busy": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "録音中・確定版を作っている途中の会議では探せません"
+          }
+        }
+      }
+    },
+    "meeting.candidates.failed.claudeNotFound": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "claude が見つからないので誤りの候補を探せません"
+          }
+        }
+      }
+    },
+    "meeting.candidates.failed.emptyTranscript": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "確定版の文字起こしが無いので探せません"
+          }
+        }
+      }
+    },
+    "meeting.candidates.failed.ignore": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「今後出さない」を書けませんでした"
+          }
+        }
+      }
+    },
+    "meeting.candidates.failed.import": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "辞書に入れられませんでした"
+          }
+        }
+      }
+    },
+    "meeting.candidates.failed.limit": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 回の費用の上限に達して止まりました"
+          }
+        }
+      }
+    },
+    "meeting.candidates.failed.meetingBudget": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この会議の費用の上限に達したので探せません"
+          }
+        }
+      }
+    },
+    "meeting.candidates.failed.running": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この会議の誤りの候補を探している途中です。少し待ってから開き直してください"
+          }
+        }
+      }
+    },
+    "meeting.candidates.failed.timeout": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "答えが時間の上限（%@）までに返りませんでした"
+          }
+        }
+      }
+    },
+    "meeting.candidates.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文字起こしの誤りの候補を Claude（Haiku）で探し、辞書に入れます"
+          }
+        }
+      }
+    },
+    "meeting.candidates.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "左は文字起こしの表記、右は正しい表記の見込みです（直せます）。チェックした語を辞書に入れ、この会議の文字起こしに当て直します"
+          }
+        }
+      }
+    },
+    "meeting.candidates.ignore": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "今後出さない"
+          }
+        }
+      }
+    },
+    "meeting.candidates.import": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取り込む（%d件）"
+          }
+        }
+      }
+    },
+    "meeting.candidates.include": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取り込む語に入れる"
+          }
+        }
+      }
+    },
+    "meeting.candidates.loading": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claude（Haiku）が文字起こしを読んでいます…"
+          }
+        }
+      }
+    },
+    "meeting.candidates.openLine": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "出てくる行を開く"
+          }
+        }
+      }
+    },
+    "meeting.candidates.rerun": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "もう一度探す"
+          }
+        }
+      }
+    },
+    "meeting.candidates.scope": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登録先"
+          }
+        }
+      }
+    },
+    "meeting.channels.all": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "すべて"
+          }
+        }
+      }
+    },
+    "meeting.channels.header": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "チャンネル"
+          }
+        }
+      }
+    },
+    "meeting.channels.untagged": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タグなし"
+          }
+        }
+      }
+    },
+    "meeting.chat.clear": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "履歴を消す"
+          }
+        }
+      }
+    },
+    "meeting.chat.clear.confirm": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "質問の履歴を消しますか"
+          }
+        }
+      }
+    },
+    "meeting.chat.copyAnswer": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "コピー"
+          }
+        }
+      }
+    },
+    "meeting.chat.copyAnswer.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この答えをコピー"
+          }
+        }
+      }
+    },
+    "meeting.chat.empty": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文字起こしだけを Claude（Opus）へ送って答えます。聞いたときだけ Claude を使います"
+          }
+        }
+      }
+    },
+    "meeting.chat.failed.claudeNotFound": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "claude が見つからないので質問できません"
+          }
+        }
+      }
+    },
+    "meeting.chat.failed.emptyQuestion": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "質問を入れてください"
+          }
+        }
+      }
+    },
+    "meeting.chat.failed.emptyTranscript": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文字起こしが無いので質問できません"
+          }
+        }
+      }
+    },
+    "meeting.chat.failed.finalizing": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "確定版の文字起こし（②）を作っている会議には質問できません。済んでから聞いてください"
+          }
+        }
+      }
+    },
+    "meeting.chat.failed.interrupted": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "質問を止めました"
+          }
+        }
+      }
+    },
+    "meeting.chat.failed.limit": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "質問が 1 回の上限に達して止まりました"
+          }
+        }
+      }
+    },
+    "meeting.chat.failed.meetingBudget": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この会議の費用の上限に達したので質問できません"
+          }
+        }
+      }
+    },
+    "meeting.chat.failed.notFound": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会議が見つかりません"
+          }
+        }
+      }
+    },
+    "meeting.chat.failed.reply": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "答えを読めませんでした"
+          }
+        }
+      }
+    },
+    "meeting.chat.failed.running": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "前の質問に答えている途中です"
+          }
+        }
+      }
+    },
+    "meeting.chat.failed.stage": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "質問の呼び出しに失敗しました"
+          }
+        }
+      }
+    },
+    "meeting.chat.failed.stopping": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "録音を止めている途中の会議には質問できません。止め終えてから聞いてください"
+          }
+        }
+      }
+    },
+    "meeting.chat.failed.timeout": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "答えが時間の上限（%@）までに返りませんでした"
+          }
+        }
+      }
+    },
+    "meeting.chat.failed.write": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "質問の履歴を読み書きできません"
+          }
+        }
+      }
+    },
+    "meeting.chat.focus": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "質問の欄へ（⌘L）"
+          }
+        }
+      }
+    },
+    "meeting.chat.header": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ask"
+          }
+        }
+      }
+    },
+    "meeting.chat.placeholder": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この会議に質問する（⌘L）"
+          }
+        }
+      }
+    },
+    "meeting.chat.preset.beforeNext": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "次回タスク"
+          }
+        }
+      }
+    },
+    "meeting.chat.preset.currentTopic": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "いまの論点は？"
+          }
+        }
+      }
+    },
+    "meeting.chat.preset.decided": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "決まったことは？"
+          }
+        }
+      }
+    },
+    "meeting.chat.preset.decisions": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "決定事項"
+          }
+        }
+      }
+    },
+    "meeting.chat.preset.openQuestions": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不明点"
+          }
+        }
+      }
+    },
+    "meeting.chat.preset.recentGist": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "さっきの話の要点は？"
+          }
+        }
+      }
+    },
+    "meeting.chat.preset.whoDoesWhat": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "誰が何をする？"
+          }
+        }
+      }
+    },
+    "meeting.chat.ref.stale": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "答えたあとに文字起こしが変わったので、この根拠の行は開けません"
+          }
+        }
+      }
+    },
+    "meeting.chat.refs": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "根拠"
+          }
+        }
+      }
+    },
+    "meeting.chat.running": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "答えを待っています…"
+          }
+        }
+      }
+    },
+    "meeting.chat.send": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ask"
+          }
+        }
+      }
+    },
+    "meeting.common.cancel": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "やめる"
+          }
+        }
+      }
+    },
+    "meeting.common.closeNotice": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "知らせを閉じる"
+          }
+        }
+      }
+    },
+    "meeting.common.dismiss": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "閉じる"
+          }
+        }
+      }
+    },
+    "meeting.common.off": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "オフ"
+          }
+        }
+      }
+    },
+    "meeting.common.on": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "オン"
+          }
+        }
+      }
+    },
+    "meeting.common.undo": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "元に戻す"
+          }
+        }
+      }
+    },
+    "meeting.common.undoFailed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "元に戻せませんでした。辞書は設定の窓（⌘,）の「用語の辞書」で直せます"
+          }
+        }
+      }
+    },
+    "meeting.date.today": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "今日"
+          }
+        }
+      }
+    },
+    "meeting.date.yesterday": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "昨日"
+          }
+        }
+      }
+    },
+    "meeting.detail.open": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開く"
+          }
+        }
+      }
+    },
+    "meeting.detection.apps": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会議として扱うアプリ"
+          }
+        }
+      }
+    },
+    "meeting.detection.browserNote": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ブラウザは、どのタブがマイクを使っているかまでは分かりません（Meet のほか、声の入力などでも出ます）。Safari は見分けられないので対象にしていません。"
+          }
+        }
+      }
+    },
+    "meeting.detection.enabled": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会議が始まったら録音を勧める"
+          }
+        }
+      }
+    },
+    "meeting.detection.ended.browser": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " がマイクを使い終えました。会議が終わったなら録音を止めますか（5 分答えが無ければ止めます）"
+          }
+        }
+      }
+    },
+    "meeting.detection.ended.meeting": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " がマイクを使い終えました。会議が終わったようです。録音を止めますか（5 分答えが無ければ止めます）"
+          }
+        }
+      }
+    },
+    "meeting.detection.endedStopped": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会議のアプリがマイクを使い終えたまま答えが無かったので、録音を止めました"
+          }
+        }
+      }
+    },
+    "meeting.detection.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タグと会議の言語は、開始の欄で選んでいるものを使います"
+          }
+        }
+      }
+    },
+    "meeting.detection.next.browser": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " がマイクを使い始めました。次の会議なら、いまの録音を止めて録りますか"
+          }
+        }
+      }
+    },
+    "meeting.detection.next.meeting": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " で別の会議が始まったようです。いまの録音を止めて、次の会議を録りますか"
+          }
+        }
+      }
+    },
+    "meeting.detection.next.record": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "止めて次を録る"
+          }
+        }
+      }
+    },
+    "meeting.detection.offer.browser": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "がマイクを使い始めました。会議なら録音しますか？"
+          }
+        }
+      }
+    },
+    "meeting.detection.offer.meeting": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "で会議が始まったようです。録音しますか？"
+          }
+        }
+      }
+    },
+    "meeting.detection.record": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "録音する"
+          }
+        }
+      }
+    },
+    "meeting.detection.saveFailed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動検出の設定を保存できません"
+          }
+        }
+      }
+    },
+    "meeting.detection.settings.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下のアプリがマイクを使い始めたら、画面の右上に小さな知らせを出します。Meeting が動いているあいだだけ見ます（窓を閉じていても見ます）。録音中は出しません。同じアプリには、マイクを使い終わるまで 1 回だけ出します。"
+          }
+        }
+      }
+    },
+    "meeting.detection.short": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会議の自動検出"
+          }
+        }
+      }
+    },
+    "meeting.detection.statusOff": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会議の自動検出 オフ"
+          }
+        }
+      }
+    },
+    "meeting.detection.statusOn": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会議の自動検出 オン"
+          }
+        }
+      }
+    },
+    "meeting.duration.hours": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "時間"
+          }
+        }
+      }
+    },
+    "meeting.duration.minutes": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分"
+          }
+        }
+      }
+    },
+    "meeting.estimate.finalize": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "見込み 約 %d 分"
+          }
+        }
+      }
+    },
+    "meeting.estimate.queue": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ほかに %d 件待ち"
+          }
+        }
+      }
+    },
+    "meeting.finalize.done": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "確定済み"
+          }
+        }
+      }
+    },
+    "meeting.finalize.failed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "確定に失敗（会議中の文字起こしは残っています）"
+          }
+        }
+      }
+    },
+    "meeting.finalize.failure.audio": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "録音ファイルを読めません"
+          }
+        }
+      }
+    },
+    "meeting.finalize.failure.audioMissing": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "音声が残っていません"
+          }
+        }
+      }
+    },
+    "meeting.finalize.failure.cancelled": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "止めました（次の起動で続けます）"
+          }
+        }
+      }
+    },
+    "meeting.finalize.failure.diarization": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "話者を分けられませんでした"
+          }
+        }
+      }
+    },
+    "meeting.finalize.failure.modelLoad": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "モデルを読み込めません"
+          }
+        }
+      }
+    },
+    "meeting.finalize.failure.modelsMissing": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "モデルがダウンロードされていません"
+          }
+        }
+      }
+    },
+    "meeting.finalize.failure.transcription": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文字にできませんでした"
+          }
+        }
+      }
+    },
+    "meeting.finalize.failure.write": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "結果を書けませんでした"
+          }
+        }
+      }
+    },
+    "meeting.finalize.pending": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "書き起こしの確定を待っています"
+          }
+        }
+      }
+    },
+    "meeting.finalize.running": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "書き起こしを確定しています"
+          }
+        }
+      }
+    },
+    "meeting.finalize.step.detectingSpeech": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "声の区間を探しています"
+          }
+        }
+      }
+    },
+    "meeting.finalize.step.diarizing": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "話者を分けています"
+          }
+        }
+      }
+    },
+    "meeting.finalize.step.loadingModels": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "モデルを読み込んでいます"
+          }
+        }
+      }
+    },
+    "meeting.finalize.step.transcribing": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文字にしています"
+          }
+        }
+      }
+    },
+    "meeting.finalize.step.writing": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "書き出しています"
+          }
+        }
+      }
+    },
+    "meeting.floating.collapse": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "畳む"
+          }
+        }
+      }
+    },
+    "meeting.floating.expand": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "広げる"
+          }
+        }
+      }
+    },
+    "meeting.floating.hide": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "浮いた窓を隠す"
+          }
+        }
+      }
+    },
+    "meeting.floating.openRoom": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会議の窓を開く"
+          }
+        }
+      }
+    },
+    "meeting.floating.saveFailed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "浮いた窓の設定を保存できませんでした"
+          }
+        }
+      }
+    },
+    "meeting.floating.show": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "浮いた窓を出す"
+          }
+        }
+      }
+    },
+    "meeting.floating.whileRecording": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "録音中に画面の右上に浮いた窓を出す"
+          }
+        }
+      }
+    },
+    "meeting.floating.whileRecording.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "既定は出しません。出さないときも、メニューバーと全体のショートカットで浮いた窓を出せます。会議の自動検出の知らせは、この設定に関係なく出ます"
+          }
+        }
+      }
+    },
+    "meeting.glossary.add": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "語を足す"
+          }
+        }
+      }
+    },
+    "meeting.glossary.addFromTranscript": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "辞書に足す"
+          }
+        }
+      }
+    },
+    "meeting.glossary.addFromTranscript.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文字起こしの語を選んでから押すと、誤りの形に入れて開きます"
+          }
+        }
+      }
+    },
+    "meeting.glossary.addPlus": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "＋ 語を足す"
+          }
+        }
+      }
+    },
+    "meeting.glossary.column.scope": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "効く範囲"
+          }
+        }
+      }
+    },
+    "meeting.glossary.column.variants": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "誤りの形"
+          }
+        }
+      }
+    },
+    "meeting.glossary.count": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d語"
+          }
+        }
+      }
+    },
+    "meeting.glossary.delete": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "消す"
+          }
+        }
+      }
+    },
+    "meeting.glossary.delete.label": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「%@」を辞書から消す（元に戻せます）"
+          }
+        }
+      }
+    },
+    "meeting.glossary.edit": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "直す"
+          }
+        }
+      }
+    },
+    "meeting.glossary.edit.label": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「%@」を直す"
+          }
+        }
+      }
+    },
+    "meeting.glossary.empty": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "まだ語はありません"
+          }
+        }
+      }
+    },
+    "meeting.glossary.empty.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "まだ語はありません"
+          }
+        }
+      }
+    },
+    "meeting.glossary.failed.load": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用語の辞書（glossary.json）を読めません。ファイルを直すまで辞書は使わず、ここでも直せません"
+          }
+        }
+      }
+    },
+    "meeting.glossary.failed.save": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用語の辞書を書けません"
+          }
+        }
+      }
+    },
+    "meeting.glossary.filter.all": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "すべての範囲"
+          }
+        }
+      }
+    },
+    "meeting.glossary.footer": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文字起こしで語を選んで右クリック（または行の「あ」）でも足せます。会議の画面の「誤りの候補」からまとめて取り込めます"
+          }
+        }
+      }
+    },
+    "meeting.glossary.global": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全体"
+          }
+        }
+      }
+    },
+    "meeting.glossary.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "誤りの形を正しい表記に直します。直すのは画面・transcript.txt・Claude に渡す文字起こしで、録った記録（transcript.jsonl）はそのまま残します"
+          }
+        }
+      }
+    },
+    "meeting.glossary.noMatch": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "合う語はありません"
+          }
+        }
+      }
+    },
+    "meeting.glossary.save": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "辞書に入れる"
+          }
+        }
+      }
+    },
+    "meeting.glossary.scope": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "効く範囲"
+          }
+        }
+      }
+    },
+    "meeting.glossary.scope.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全体＝すべての会議。タグ＝そのタグを付けた会議だけ"
+          }
+        }
+      }
+    },
+    "meeting.glossary.scope.label": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「%@」の効く範囲"
+          }
+        }
+      }
+    },
+    "meeting.glossary.search": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "語を探す"
+          }
+        }
+      }
+    },
+    "meeting.glossary.term": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正しい表記"
+          }
+        }
+      }
+    },
+    "meeting.glossary.term.merge": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "既存の「%1$@」に足します（誤りの形 %2$d つ → %3$d つ）"
+          }
+        }
+      }
+    },
+    "meeting.glossary.term.mergeShort": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "既存の「%@」に足す"
+          }
+        }
+      }
+    },
+    "meeting.glossary.term.new": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新しい語として足します"
+          }
+        }
+      }
+    },
+    "meeting.glossary.term.newShort": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新しい語"
+          }
+        }
+      }
+    },
+    "meeting.glossary.term.suggestionHelp": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選ぶと、この語に誤りの形を足します（↑↓で選び Return で決める。Esc で閉じる）"
+          }
+        }
+      }
+    },
+    "meeting.glossary.term.suggestions": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "辞書の中の近い語"
+          }
+        }
+      }
+    },
+    "meeting.glossary.term.variantCount": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "誤りの形 %d つ"
+          }
+        }
+      }
+    },
+    "meeting.glossary.variant.add": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "誤りの形を足す"
+          }
+        }
+      }
+    },
+    "meeting.glossary.variant.addLabel": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「%@」に誤りの形を足す"
+          }
+        }
+      }
+    },
+    "meeting.glossary.variant.placeholder": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "誤りの形（Return で足す）"
+          }
+        }
+      }
+    },
+    "meeting.glossary.variants": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "誤りの形（読点で区切る）"
+          }
+        }
+      }
+    },
+    "meeting.group.thisWeek": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "今週"
+          }
+        }
+      }
+    },
+    "meeting.health.bad": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "録れていない見込みがあります"
+          }
+        }
+      }
+    },
+    "meeting.health.caution": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "録音に気になる所があります"
+          }
+        }
+      }
+    },
+    "meeting.health.fileBehind": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@の録音ファイルが経過より %2$@ 秒遅れています"
+          }
+        }
+      }
+    },
+    "meeting.health.frameRate": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@の音の届く量が合いません（%2$@ 倍）。音が欠けて文字にならないおそれがあります"
+          }
+        }
+      }
+    },
+    "meeting.health.good": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "録れています"
+          }
+        }
+      }
+    },
+    "meeting.health.noTranscript": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@の音はあるのに、%2$@ 秒ぶん文字になっていません"
+          }
+        }
+      }
+    },
+    "meeting.health.silenceFilled": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@の音の %2$@%% が届かず、無音で埋めています"
+          }
+        }
+      }
+    },
+    "meeting.hotkey.enabled": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meeting が前に無くても効くショートカットを使う"
+          }
+        }
+      }
+    },
+    "meeting.hotkey.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Google Meet や Teams を前にしたままでも効きます。録音を始めるときは、一覧の窓の開始の欄でいま選んでいるもので始めます。アクセシビリティの許可は要りません。"
+          }
+        }
+      }
+    },
+    "meeting.hotkey.recordPrompt": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キーを押す（esc でやめる）"
+          }
+        }
+      }
+    },
+    "meeting.hotkey.rejected.key": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このキーは使えません。文字か数字のキーにしてください。"
+          }
+        }
+      }
+    },
+    "meeting.hotkey.rejected.modifier": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "⌘ か ⌃ を含めてください。"
+          }
+        }
+      }
+    },
+    "meeting.hotkey.rejected.taken": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "もう一方のショートカットと同じキーです。"
+          }
+        }
+      }
+    },
+    "meeting.hotkey.reset": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "既定に戻す"
+          }
+        }
+      }
+    },
+    "meeting.hotkey.saveFailed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全体のショートカットの設定を保存できませんでした。もう一度変えてください。"
+          }
+        }
+      }
+    },
+    "meeting.hotkey.section": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全体のショートカット"
+          }
+        }
+      }
+    },
+    "meeting.hotkey.toggleFloating": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "浮いた窓を出す・畳む"
+          }
+        }
+      }
+    },
+    "meeting.hotkey.toggleRecording": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "録音を始める・止める"
+          }
+        }
+      }
+    },
+    "meeting.hotkey.unregistered": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ほかのアプリが同じキーを使っているため登録できませんでした。別のキーにしてください。"
+          }
+        }
+      }
+    },
+    "meeting.import.label": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取り込み"
+          }
+        }
+      }
+    },
+    "meeting.language.english": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "英語"
+          }
+        }
+      }
+    },
+    "meeting.language.japanese": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "日本語"
+          }
+        }
+      }
+    },
+    "meeting.level.mic": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "マイク"
+          }
+        }
+      }
+    },
+    "meeting.level.remote": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "相手"
+          }
+        }
+      }
+    },
+    "meeting.list.audioRetained": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "音声あり"
+          }
+        }
+      }
+    },
+    "meeting.list.delete": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "消す"
+          }
+        }
+      }
+    },
+    "meeting.list.delete.confirm": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この会議のフォルダ（文字起こし・音声など）をゴミ箱に入れます。Finder のゴミ箱から戻せます。"
+          }
+        }
+      }
+    },
+    "meeting.list.delete.failed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会議を消せませんでした"
+          }
+        }
+      }
+    },
+    "meeting.list.delete.permanent": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完全に消す"
+          }
+        }
+      }
+    },
+    "meeting.list.delete.permanentConfirm": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この置き場ではゴミ箱に入れられません。完全に消しますか。元に戻せません。"
+          }
+        }
+      }
+    },
+    "meeting.list.empty": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "まだ会議はありません"
+          }
+        }
+      }
+    },
+    "meeting.list.titleFilter": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "題で探す"
+          }
+        }
+      }
+    },
+    "meeting.liveChat.failed.limit": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会議中の質問が 1 回の上限に達して止まりました"
+          }
+        }
+      }
+    },
+    "meeting.liveChat.failed.timeout": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会議中の質問の答えが時間の上限（%@）までに返りませんでした"
+          }
+        }
+      }
+    },
+    "meeting.liveChat.notice": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "質問すると、ここまでの文字起こしを Claude（Opus）へ送ります"
+          }
+        }
+      }
+    },
+    "meeting.loginItem": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ログイン時に起動"
+          }
+        }
+      }
+    },
+    "meeting.loginItem.failed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ログイン項目を変えられませんでした。システム設定の「一般 → ログイン項目」で確かめてください。"
+          }
+        }
+      }
+    },
+    "meeting.loginItem.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入にすると、Mac にログインしたときに Meeting が起動します。自動検出は Meeting が動いている間だけ働くので、会議の前に起動し忘れても知らせが出ます。"
+          }
+        }
+      }
+    },
+    "meeting.loginItem.needsApproval": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS の承認待ちです。システム設定の「一般 → ログイン項目」で Meeting を入にすると、ログイン時に起動します。"
+          }
+        }
+      }
+    },
+    "meeting.loginItem.openSettings": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ログイン項目を開く"
+          }
+        }
+      }
+    },
+    "meeting.mcp.claudeCode": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claude Code（ターミナルに貼る）"
+          }
+        }
+      }
+    },
+    "meeting.mcp.copy": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "コピー"
+          }
+        }
+      }
+    },
+    "meeting.mcp.desktop": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claude Desktop など（設定の JSON の mcpServers に足す）"
+          }
+        }
+      }
+    },
+    "meeting.mcp.intro": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会議の記録（一覧・検索・文字起こし）を、Claude Code・Claude Desktop など MCP に対応したアプリから読めます。読むだけで、書き換えません。Meeting を動かしていなくても読めます"
+          }
+        }
+      }
+    },
+    "meeting.mcp.missing": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このアプリの中に meeting-mcp がありません。make meeting-app で作った Meeting.app から開いてください"
+          }
+        }
+      }
+    },
+    "meeting.mcp.tools": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "道具: list_meetings・search_meetings・get_transcript。アプリの場所を移したら登録し直してください"
+          }
+        }
+      }
+    },
+    "meeting.menu": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会議"
+          }
+        }
+      }
+    },
+    "meeting.menu.guide": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使い方"
+          }
+        }
+      }
+    },
+    "meeting.menu.openList": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一覧の窓を開く"
+          }
+        }
+      }
+    },
+    "meeting.menu.openRoom": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "録音中の会議の窓を開く"
+          }
+        }
+      }
+    },
+    "meeting.menu.quit": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meeting を終了"
+          }
+        }
+      }
+    },
+    "meeting.menu.settings": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定…"
+          }
+        }
+      }
+    },
+    "meeting.menu.start": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "録音を始める"
+          }
+        }
+      }
+    },
+    "meeting.menu.stop": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "録音を止める"
+          }
+        }
+      }
+    },
+    "meeting.microphone.auto": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動"
+          }
+        }
+      }
+    },
+    "meeting.microphone.builtIn": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "内蔵マイク"
+          }
+        }
+      }
+    },
+    "meeting.microphone.hfp": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ヘッドセットが通話向けの形（HFP）になっています。Teams がヘッドセットのマイクを使っている見込みです。録音は影響を受けません"
+          }
+        }
+      }
+    },
+    "meeting.microphone.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動は、既定の入力が Bluetooth のヘッドセットなら Mac の内蔵マイクで録ります（ヘッドセットのマイクを開くと、聞こえる音と会議アプリの音が通話向けの形に落ちるため）"
+          }
+        }
+      }
+    },
+    "meeting.microphone.inUse": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自分の声:"
+          }
+        }
+      }
+    },
+    "meeting.microphone.systemDefault": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "既定の入力"
+          }
+        }
+      }
+    },
+    "meeting.models.failed.busy": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ほかでモデルをダウンロードしている途中です"
+          }
+        }
+      }
+    },
+    "meeting.models.failed.hash": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ダウンロードしたモデルのファイルが固定と違ったので使いません"
+          }
+        }
+      }
+    },
+    "meeting.models.failed.host": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "許していない宛先へ転送されそうになったので止めました"
+          }
+        }
+      }
+    },
+    "meeting.models.failed.network": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "モデルを取れませんでした。通信を確かめてやり直してください"
+          }
+        }
+      }
+    },
+    "meeting.models.failed.other": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "モデルをダウンロードできませんでした"
+          }
+        }
+      }
+    },
+    "meeting.models.install": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "モデルをダウンロード"
+          }
+        }
+      }
+    },
+    "meeting.models.installing": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "モデルをダウンロードしています"
+          }
+        }
+      }
+    },
+    "meeting.models.missing": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "書き起こしの確定に使うモデルがダウンロードされていません（約 1.7 GB。Hugging Face から固定した版をダウンロードし、照合してから使います）"
+          }
+        }
+      }
+    },
+    "meeting.naming": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "話者に名前を付ける"
+          }
+        }
+      }
+    },
+    "meeting.naming.empty": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "名前を付けられる話者がいません。確定版（会議の後のかけ直し）が済むと、番号の付いた話者に名前を付けられます"
+          }
+        }
+      }
+    },
+    "meeting.naming.failed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "名前を保存できませんでした"
+          }
+        }
+      }
+    },
+    "meeting.naming.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "名前は文字起こし（transcript.txt）と、Ask で Claude に渡す文字起こしに使います"
+          }
+        }
+      }
+    },
+    "meeting.naming.placeholder": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "名前"
+          }
+        }
+      }
+    },
+    "meeting.naming.save": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存"
+          }
+        }
+      }
+    },
+    "meeting.nav.allMeetings": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "すべての会議"
+          }
+        }
+      }
+    },
+    "meeting.nav.record": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "録音する"
+          }
+        }
+      }
+    },
+    "meeting.nav.search": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "検索"
+          }
+        }
+      }
+    },
+    "meeting.nav.settings": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定"
+          }
+        }
+      }
+    },
+    "meeting.nav.setupOptions": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "録音の設定"
+          }
+        }
+      }
+    },
+    "meeting.nav.tags": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タグ"
+          }
+        }
+      }
+    },
+    "meeting.nextStep.guide": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使い方を開く"
+          }
+        }
+      }
+    },
+    "meeting.nextStep.installModels": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "もう一度入れる"
+          }
+        }
+      }
+    },
+    "meeting.nextStep.privacy": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プライバシーの設定を開く"
+          }
+        }
+      }
+    },
+    "meeting.nextStep.storage": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ストレージの設定を開く"
+          }
+        }
+      }
+    },
+    "meeting.problem.diskSpaceCritical": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ディスクの空きが 300 MB を切りました。まもなく録音を書けなくなります。要らないファイルを消すか、録音を止めてください"
+          }
+        }
+      }
+    },
+    "meeting.problem.diskSpaceLow": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ディスクの空きが 1 GB を切りました。録音は続けますが、長い会議では書けなくなることがあります"
+          }
+        }
+      }
+    },
+    "meeting.problem.inputLost": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入力の機器が変わったあと、マイクを開き直しています（その間の音は欠けます）"
+          }
+        }
+      }
+    },
+    "meeting.problem.inputRebuilt": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入力の機器が変わったので、つなぎ直しました"
+          }
+        }
+      }
+    },
+    "meeting.problem.lagging": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "認識が追いついていません（一部の音を認識に渡せませんでした。録音は欠けていません）"
+          }
+        }
+      }
+    },
+    "meeting.problem.microphoneResumed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自分の声がまた録れるようになりました"
+          }
+        }
+      }
+    },
+    "meeting.problem.microphoneSilent": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自分の声が録れていません。マイクを確かめてください（つなぎ直しを続けています）"
+          }
+        }
+      }
+    },
+    "meeting.problem.microphoneSilent.named": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自分の声が録れていません。マイク（%@）を確かめてください（つなぎ直しを続けています）"
+          }
+        }
+      }
+    },
+    "meeting.problem.openSettings": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定を開く"
+          }
+        }
+      }
+    },
+    "meeting.problem.recognitionFailed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "認識が止まりました。録音は続いています（会議の後の書き起こしで補います）"
+          }
+        }
+      }
+    },
+    "meeting.problem.remoteLost": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "出力の機器が変わったあと、相手の音の取り込みをつなぎ直しています（その間の相手の発言は欠けます）"
+          }
+        }
+      }
+    },
+    "meeting.problem.remoteRebuilt": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "出力の機器が変わったので、相手の音の取り込みをつなぎ直しました"
+          }
+        }
+      }
+    },
+    "meeting.problem.remoteSilent": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "相手の音が届いていません。システム設定 › プライバシーとセキュリティ で音声の取り込みの許可を確かめてください。"
+          }
+        }
+      }
+    },
+    "meeting.problem.remoteSilent.deviceChanged": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "出力の機器が変わってから、相手の音が届いていません。会議アプリの出力の機器を確かめてください。"
+          }
+        }
+      }
+    },
+    "meeting.problem.remoteUnavailable": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "相手の音を取れないので、マイクだけで続けます（相手の発言は文字になりません）"
+          }
+        }
+      }
+    },
+    "meeting.problem.transcriptWriteFailed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文字起こしをファイルに書けませんでした"
+          }
+        }
+      }
+    },
+    "meeting.problem.writeFailed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "録音ファイルに書けませんでした。録音が欠けています"
+          }
+        }
+      }
+    },
+    "meeting.quickOpen.empty": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当たるものがありません"
+          }
+        }
+      }
+    },
+    "meeting.quickOpen.menu": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会議と操作を開く…"
+          }
+        }
+      }
+    },
+    "meeting.quickOpen.placeholder": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会議の名前・タグ・日付・操作の名前"
+          }
+        }
+      }
+    },
+    "meeting.quickOpen.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会議と操作を開く"
+          }
+        }
+      }
+    },
+    "meeting.ready.finalizeFailed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " の確定版を作れませんでした"
+          }
+        }
+      }
+    },
+    "meeting.ready.notice": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会議のあとの知らせ"
+          }
+        }
+      }
+    },
+    "meeting.ready.open": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開く"
+          }
+        }
+      }
+    },
+    "meeting.record.recording": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "録音中"
+          }
+        }
+      }
+    },
+    "meeting.record.start": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "録音を始める"
+          }
+        }
+      }
+    },
+    "meeting.record.starting": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "録音を始めています…"
+          }
+        }
+      }
+    },
+    "meeting.record.stop": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "録音を止める"
+          }
+        }
+      }
+    },
+    "meeting.record.stopping": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "止めています（最後の発言を確かめています）…"
+          }
+        }
+      }
+    },
+    "meeting.recording.openRoom": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会議の窓を開く"
+          }
+        }
+      }
+    },
+    "meeting.room.copiedTranscript": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "コピーしました"
+          }
+        }
+      }
+    },
+    "meeting.room.copyTranscript": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全文をコピー"
+          }
+        }
+      }
+    },
+    "meeting.room.copyTranscript.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全文をコピー（⌘⇧C）"
+          }
+        }
+      }
+    },
+    "meeting.room.delete.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "削除（ゴミ箱へ。戻せます）"
+          }
+        }
+      }
+    },
+    "meeting.room.delete.label": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この会議を削除（ゴミ箱へ。戻せます）"
+          }
+        }
+      }
+    },
+    "meeting.room.meterRemote": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "相手"
+          }
+        }
+      }
+    },
+    "meeting.room.meterSelf": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自分"
+          }
+        }
+      }
+    },
+    "meeting.room.realtimeNote": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会議のあとに高精度版に作り直します"
+          }
+        }
+      }
+    },
+    "meeting.room.search": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この会議の中を検索"
+          }
+        }
+      }
+    },
+    "meeting.room.search.focus": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この会議の中を検索（⌘F）"
+          }
+        }
+      }
+    },
+    "meeting.room.search.next": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "次の一致（⌘G・Return）"
+          }
+        }
+      }
+    },
+    "meeting.room.search.previous": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "前の一致（⇧⌘G・⇧Return）"
+          }
+        }
+      }
+    },
+    "meeting.room.searchEmpty": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当たる発言がありません"
+          }
+        }
+      }
+    },
+    "meeting.room.speakers.active": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ の発言 %2$d件"
+          }
+        }
+      }
+    },
+    "meeting.room.speakers.chip": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@（話した長さの %2$d%%・%3$d件）"
+          }
+        }
+      }
+    },
+    "meeting.room.speakers.clear": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "すべて表示"
+          }
+        }
+      }
+    },
+    "meeting.room.speakers.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "押すとその人の発言だけ表示"
+          }
+        }
+      }
+    },
+    "meeting.room.stop": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "止める"
+          }
+        }
+      }
+    },
+    "meeting.room.translate": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻訳"
+          }
+        }
+      }
+    },
+    "meeting.row.transcribed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文字起こし済み"
+          }
+        }
+      }
+    },
+    "meeting.save": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存"
+          }
+        }
+      }
+    },
+    "meeting.scene.inPerson": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "対面"
+          }
+        }
+      }
+    },
+    "meeting.scene.roomToWeb": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会議室から Web 会議"
+          }
+        }
+      }
+    },
+    "meeting.scene.web": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Web 会議"
+          }
+        }
+      }
+    },
+    "meeting.search.clear": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "検索をやめる"
+          }
+        }
+      }
+    },
+    "meeting.search.empty": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当たる会議がありません"
+          }
+        }
+      }
+    },
+    "meeting.search.focus": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "検索の欄へ"
+          }
+        }
+      }
+    },
+    "meeting.search.period": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "期間"
+          }
+        }
+      }
+    },
+    "meeting.search.period.all": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全期間"
+          }
+        }
+      }
+    },
+    "meeting.search.period.month": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 日以内"
+          }
+        }
+      }
+    },
+    "meeting.search.period.quarter": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "90 日以内"
+          }
+        }
+      }
+    },
+    "meeting.search.period.week": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "7 日以内"
+          }
+        }
+      }
+    },
+    "meeting.search.period.year": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 年以内"
+          }
+        }
+      }
+    },
+    "meeting.search.placeholder": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会議の題と文字起こしを探す"
+          }
+        }
+      }
+    },
+    "meeting.search.results": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "検索の結果（新しい順）"
+          }
+        }
+      }
+    },
+    "meeting.search.tag": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タグ"
+          }
+        }
+      }
+    },
+    "meeting.search.tag.all": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "すべてのタグ"
+          }
+        }
+      }
+    },
+    "meeting.settings.detection": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動検出"
+          }
+        }
+      }
+    },
+    "meeting.settings.general": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一般"
+          }
+        }
+      }
+    },
+    "meeting.settings.glossary": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用語の辞書"
+          }
+        }
+      }
+    },
+    "meeting.settings.mcp": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MCP"
+          }
+        }
+      }
+    },
+    "meeting.setup.consent": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "録音することを、参加者に事前に伝えてください（対面も同じ）。"
+          }
+        }
+      }
+    },
+    "meeting.setup.header": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新しい会議"
+          }
+        }
+      }
+    },
+    "meeting.setup.language": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会議の言語"
+          }
+        }
+      }
+    },
+    "meeting.setup.microphone": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自分の声を録るマイク"
+          }
+        }
+      }
+    },
+    "meeting.setup.scene": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "場面"
+          }
+        }
+      }
+    },
+    "meeting.setup.tags": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タグ"
+          }
+        }
+      }
+    },
+    "meeting.setup.tags.addFailed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タグを作れませんでした"
+          }
+        }
+      }
+    },
+    "meeting.setup.tags.clear": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入力を消す"
+          }
+        }
+      }
+    },
+    "meeting.setup.tags.create": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "作る"
+          }
+        }
+      }
+    },
+    "meeting.setup.tags.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "複数付けられます。タグごとの用語の辞書も当てます"
+          }
+        }
+      }
+    },
+    "meeting.setup.tags.new": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タグを入力"
+          }
+        }
+      }
+    },
+    "meeting.setup.tags.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "なし"
+          }
+        }
+      }
+    },
+    "meeting.setup.tags.remove": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "外す"
+          }
+        }
+      }
+    },
+    "meeting.setup.translate": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "訳を出す"
+          }
+        }
+      }
+    },
+    "meeting.setup.translate.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "確定した発言ごとに Mac の中で訳し、行の下に出します（日本語の会議は英語に、英語の会議は日本語に）。訳は外に送りません。"
+          }
+        }
+      }
+    },
+    "meeting.soundCheck": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "音を確かめる"
+          }
+        }
+      }
+    },
+    "meeting.soundCheck.attention": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "要確認: "
+          }
+        }
+      }
+    },
+    "meeting.soundCheck.claudeMissing": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "claude が見つかりません。Ask を使えません"
+          }
+        }
+      }
+    },
+    "meeting.soundCheck.disk": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ディスクの空き %@"
+          }
+        }
+      }
+    },
+    "meeting.soundCheck.diskUnknown": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ディスクの空きを読めませんでした"
+          }
+        }
+      }
+    },
+    "meeting.soundCheck.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "本番と同じ開き方でマイクと相手の音を 5 秒開き、録れるかを確かめます（録音はしません）"
+          }
+        }
+      }
+    },
+    "meeting.soundCheck.microphone": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "マイク"
+          }
+        }
+      }
+    },
+    "meeting.soundCheck.microphoneFrames": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "マイクの音の届く量が合いません（%@ 倍）。録っても文字にならないおそれがあります"
+          }
+        }
+      }
+    },
+    "meeting.soundCheck.microphoneQuiet": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "マイクに声が届きませんでした。話しながらもう一度確かめてください"
+          }
+        }
+      }
+    },
+    "meeting.soundCheck.modelsMissing": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "確定版のモデルがまだありません。録音のあと、会議の窓の案内から入れてください"
+          }
+        }
+      }
+    },
+    "meeting.soundCheck.outputHFP": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "出力がヘッドセットの通話の形（HFP）です。相手の音は通話の音質（16 kHz）で録ります"
+          }
+        }
+      }
+    },
+    "meeting.soundCheck.passed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "録れます（気になる所はありませんでした）"
+          }
+        }
+      }
+    },
+    "meeting.soundCheck.remote": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "相手の音を開けました"
+          }
+        }
+      }
+    },
+    "meeting.soundCheck.remoteFrames": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "相手の音の届く量が合いません（%@ 倍）。相手の発言が文字にならないおそれがあります"
+          }
+        }
+      }
+    },
+    "meeting.soundCheck.running": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "音を確かめています（5 秒）…"
+          }
+        }
+      }
+    },
+    "meeting.soundCheck.unavailable": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "録音の途中なので確かめられませんでした"
+          }
+        }
+      }
+    },
+    "meeting.start.alreadyRecording": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "すでに録音しています"
+          }
+        }
+      }
+    },
+    "meeting.start.diskSpace": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ディスクの空きが 2 GB 未満なので、録音を始めませんでした"
+          }
+        }
+      }
+    },
+    "meeting.start.microphoneBluetoothOnly": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "既定の入力が Bluetooth のマイクか種類の分からない機器（集約・仮想など）で、内蔵マイクが無いので録音を始めませんでした（Bluetooth のマイクを開くとヘッドセットが通話向けの形に切り替わり、会議の音が乱れることがあります）。そのマイクで録るなら「既定の入力」を選んでください"
+          }
+        }
+      }
+    },
+    "meeting.start.microphoneDenied": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "マイクを使う許可がありません。システム設定 › プライバシーとセキュリティ › マイク の一覧で「Meeting」（このアプリ）をオンにしてください"
+          }
+        }
+      }
+    },
+    "meeting.start.microphoneUnavailable": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "マイクを開けませんでした（入力の機器を確かめてください）"
+          }
+        }
+      }
+    },
+    "meeting.start.storage": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会議のフォルダを作れませんでした"
+          }
+        }
+      }
+    },
+    "meeting.start.unknown": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "録音を始められませんでした"
+          }
+        }
+      }
+    },
+    "meeting.stopped.failure": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "マイクを開き直せず録音を続けられなくなったので止めました"
+          }
+        }
+      }
+    },
+    "meeting.stopped.noAnswer": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "答えが無かったので録音を止めました"
+          }
+        }
+      }
+    },
+    "meeting.stopped.sleep": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スリープしたので録音を止めました"
+          }
+        }
+      }
+    },
+    "meeting.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会議"
+          }
+        }
+      }
+    },
+    "meeting.title.editHint": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会議名を直す（Return で保存）"
+          }
+        }
+      }
+    },
+    "meeting.title.label": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会議名"
+          }
+        }
+      }
+    },
+    "meeting.title.placeholder": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会議名（空でもよい。後から直せます）"
+          }
+        }
+      }
+    },
+    "meeting.title.saveFailed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会議名を保存できませんでした。"
+          }
+        }
+      }
+    },
+    "meeting.toast.copiedAnswer": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "答えをコピーしました"
+          }
+        }
+      }
+    },
+    "meeting.toast.copiedLine": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "#%d の発言をコピーしました"
+          }
+        }
+      }
+    },
+    "meeting.toast.copiedTranscript": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全文をコピーしました"
+          }
+        }
+      }
+    },
+    "meeting.toast.deletedPermanently": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「%@」を完全に消しました"
+          }
+        }
+      }
+    },
+    "meeting.toast.glossaryImportReverted": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取り込みを元に戻し、文字起こしを当て直しました"
+          }
+        }
+      }
+    },
+    "meeting.toast.glossaryImported": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "辞書に%d語を取り込み、文字起こしを直しました"
+          }
+        }
+      }
+    },
+    "meeting.toast.glossaryMoved": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「%1$@」の効く範囲を「%2$@」にしました"
+          }
+        }
+      }
+    },
+    "meeting.toast.glossaryRemoved": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「%@」を辞書から消しました"
+          }
+        }
+      }
+    },
+    "meeting.toast.glossaryRestored": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "辞書を元に戻しました"
+          }
+        }
+      }
+    },
+    "meeting.toast.glossaryVariantAdded": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「%1$@」に誤りの形「%2$@」を足しました"
+          }
+        }
+      }
+    },
+    "meeting.toast.notSelf": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「自分」を外しました。この会議では自動で付けません"
+          }
+        }
+      }
+    },
+    "meeting.toast.trashed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「%@」をゴミ箱に移しました（Finder のゴミ箱から戻せます）"
+          }
+        }
+      }
+    },
+    "meeting.transcript.copy": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この発言をコピー"
+          }
+        }
+      }
+    },
+    "meeting.transcript.edit": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "行を直す…"
+          }
+        }
+      }
+    },
+    "meeting.transcript.edit.short": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この発言を直す"
+          }
+        }
+      }
+    },
+    "meeting.transcript.edited": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "直した"
+          }
+        }
+      }
+    },
+    "meeting.transcript.empty": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "まだ発言はありません"
+          }
+        }
+      }
+    },
+    "meeting.transcript.failed.busy": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "録音中か確定版を作っている途中なので、いまは文字起こしを直せません"
+          }
+        }
+      }
+    },
+    "meeting.transcript.failed.empty": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "空の行にはできません"
+          }
+        }
+      }
+    },
+    "meeting.transcript.failed.notFound": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "直す行が見つかりません。会議の窓を開き直してください"
+          }
+        }
+      }
+    },
+    "meeting.transcript.failed.speaker": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同じ経路の別の話者だけを選べます"
+          }
+        }
+      }
+    },
+    "meeting.transcript.failed.tooLong": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 行が長すぎます（2000 字まで）"
+          }
+        }
+      }
+    },
+    "meeting.transcript.failed.unreadable": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文字起こしの直し（transcript.edits.json）を読めないので、直せません"
+          }
+        }
+      }
+    },
+    "meeting.transcript.failed.write": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文字起こしの直しを保存できませんでした"
+          }
+        }
+      }
+    },
+    "meeting.transcript.header": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文字起こし"
+          }
+        }
+      }
+    },
+    "meeting.transcript.merge": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "話者をまとめる…"
+          }
+        }
+      }
+    },
+    "meeting.transcript.merge.confirm": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "まとめる"
+          }
+        }
+      }
+    },
+    "meeting.transcript.merge.from": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "まとめる話者"
+          }
+        }
+      }
+    },
+    "meeting.transcript.merge.into": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "残す話者"
+          }
+        }
+      }
+    },
+    "meeting.transcript.merge.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "まとめる話者の行を、残す話者に 1 行ずつ付け替えます。同じ経路（相手どうし・対面どうし）の話者だけをまとめられます。あとから行ごとに戻せます"
+          }
+        }
+      }
+    },
+    "meeting.transcript.merge.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "話者をまとめる"
+          }
+        }
+      }
+    },
+    "meeting.transcript.revert": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "直しを戻す"
+          }
+        }
+      }
+    },
+    "meeting.transcript.speaker": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "話者を替える"
+          }
+        }
+      }
+    },
+    "meeting.transcript.speaking": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "話しています…"
+          }
+        }
+      }
+    },
+    "meeting.transcript.toGlossary": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選んだ語を辞書に足す（選んでいなければこの発言）"
+          }
+        }
+      }
+    },
+    "meeting.transcript.tools": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この発言の道具"
+          }
+        }
+      }
+    },
+    "meeting.transcript.unanchored": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "② のやり直しで行が合わなかった直し %d 件（transcript.edits.json に残っています）"
+          }
+        }
+      }
+    },
+    "meeting.translation.detailFailed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文字起こしを訳せませんでした"
+          }
+        }
+      }
+    },
+    "meeting.translation.failed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "発言を訳せませんでした。文字起こしは続きます"
+          }
+        }
+      }
+    },
+    "meeting.translation.install": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "言語のデータを入れる"
+          }
+        }
+      }
+    },
+    "meeting.translation.installFailed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "言語のデータを入れられませんでした。システム設定の「一般」→「言語と地域」→「翻訳言語」からも入れられます"
+          }
+        }
+      }
+    },
+    "meeting.translation.installing": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "言語のデータを入れています…"
+          }
+        }
+      }
+    },
+    "meeting.translation.needsDownload": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "訳に使う言語のデータが入っていません。録音の前に入れてください（入れるまでは訳を出しません。録音はできます）"
+          }
+        }
+      }
+    },
+    "meeting.translation.running": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "訳しています…"
+          }
+        }
+      }
+    },
+    "meeting.translation.unsupported": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この Mac では、この言語の組の訳を出せません"
+          }
+        }
+      }
+    },
+    "meeting.transport.aggregate": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "機器の束ね"
+          }
+        }
+      }
+    },
+    "meeting.transport.bluetooth": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bluetooth"
+          }
+        }
+      }
+    },
+    "meeting.transport.bluetoothLE": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bluetooth LE"
+          }
+        }
+      }
+    },
+    "meeting.transport.builtIn": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "内蔵"
+          }
+        }
+      }
+    },
+    "meeting.transport.continuity": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone"
+          }
+        }
+      }
+    },
+    "meeting.transport.other": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "その他"
+          }
+        }
+      }
+    },
+    "meeting.transport.usb": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "USB"
+          }
+        }
+      }
+    },
+    "meeting.transport.virtual": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仮想"
+          }
+        }
+      }
+    },
+    "meeting.unfinished.audioExpired": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "確定が済まないまま 7 日を過ぎた会議の音声を消しました（書き起こしは残っています）"
+          }
+        }
+      }
+    },
+    "meeting.unfinished.audioExpires": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "音声を消す日:"
+          }
+        }
+      }
+    },
+    "meeting.unfinished.discardAudio": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "録音ファイルを削除…"
+          }
+        }
+      }
+    },
+    "meeting.unfinished.discardAudio.confirm": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この会議の録音ファイルを削除します。確定版の文字起こしは作れなくなります（会議中の文字起こしは残ります）。元に戻せません。"
+          }
+        }
+      }
+    },
+    "meeting.unfinished.discardAudio.failed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "音声を消せません（録音中か、確定の待ち・途中の会議です）"
+          }
+        }
+      }
+    },
+    "meeting.unfinished.notice": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "書き起こしの確定に失敗した会議があります（録音ファイルは残っています）"
+          }
+        }
+      }
+    },
+    "meeting.unfinished.refinalize": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "確定をやり直す"
+          }
+        }
+      }
+    },
+    "meeting.voice.automatic": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動"
+          }
+        }
+      }
+    },
+    "meeting.voice.automaticHelp": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "覚えた自分の声に近いので、自動で「自分」と付けました"
+          }
+        }
+      }
+    },
+    "meeting.voice.clear": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "覚えた声を消す"
+          }
+        }
+      }
+    },
+    "meeting.voice.clearConfirm": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "覚えた自分の声を消しますか？"
+          }
+        }
+      }
+    },
+    "meeting.voice.clearConfirmMessage": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "消すと元に戻せません。次の Web 会議や「自分の声を覚える」で、また一から覚えます。"
+          }
+        }
+      }
+    },
+    "meeting.voice.clearHelp": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "覚えた自分の声を消します（会議の文字起こしと名前は消えません）"
+          }
+        }
+      }
+    },
+    "meeting.voice.cleared": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "覚えた声を消しました。"
+          }
+        }
+      }
+    },
+    "meeting.voice.enroll": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自分の声を覚える"
+          }
+        }
+      }
+    },
+    "meeting.voice.enrollBusy": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "録音中や、会議の確定版を作っている間は覚えられません。終わってからもう一度押してください。"
+          }
+        }
+      }
+    },
+    "meeting.voice.enrollDone": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自分の声を覚えました。次の対面の会議から「自分」を付けます。"
+          }
+        }
+      }
+    },
+    "meeting.voice.enrollFailed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "声を覚えられませんでした。もう一度試してください。"
+          }
+        }
+      }
+    },
+    "meeting.voice.enrollMicrophone": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "マイクを開けませんでした。マイクの選択と、システム設定のマイクの許可を確かめてください。"
+          }
+        }
+      }
+    },
+    "meeting.voice.enrollModels": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "話者を分けるモデルがまだありません。先にモデルをダウンロードしてください。"
+          }
+        }
+      }
+    },
+    "meeting.voice.enrollRead": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "20 秒ほど、ふだんの声で読み上げてください（会議で使うマイクで録ります）。"
+          }
+        }
+      }
+    },
+    "meeting.voice.enrollSentence": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "本日はお時間をいただきありがとうございます。まず前回の振り返りをして、そのあと今月の進み具合と来月の予定を確認させてください。気になる点があれば、途中でも遠慮なく聞いてください。"
+          }
+        }
+      }
+    },
+    "meeting.voice.enrollTooQuiet": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "声が短いか小さくて覚えられませんでした。マイクに近づいて、もう一度読み上げてください。"
+          }
+        }
+      }
+    },
+    "meeting.voice.enrolling": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "聞いています…"
+          }
+        }
+      }
+    },
+    "meeting.voice.learned": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "覚えた声"
+          }
+        }
+      }
+    },
+    "meeting.voice.learnedValue": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$d 回・%2$d 秒（最終更新 %3$@）"
+          }
+        }
+      }
+    },
+    "meeting.voice.matching": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "対面で自分の声を見分ける"
+          }
+        }
+      }
+    },
+    "meeting.voice.matching.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "対面・会議室の会議では全員の声が同じマイクに入ります。確定版を作るとき、覚えた声にいちばん近い話者に「自分」と付けます（近さが足りないときは付けません）。Web 会議ではマイクの声が自分なので、会議のたびに自分の声を覚えます。"
+          }
+        }
+      }
+    },
+    "meeting.voice.notLearned": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "まだ覚えていません"
+          }
+        }
+      }
+    },
+    "meeting.voice.notSelf": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自分ではない"
+          }
+        }
+      }
+    },
+    "meeting.voice.notSelfHelp": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動で付けた「自分」を外します（この会議では自動で付けません）"
+          }
+        }
+      }
+    },
+    "meeting.voice.privacy": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "声は Mac の中だけで扱います。残すのは声の特徴を表す数だけで、音声は残さず、その数から声を作り直すこともできません。外へは送りません。"
+          }
+        }
+      }
+    },
+    "meeting.voice.section": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自分の声"
+          }
+        }
+      }
+    },
+    "meeting.voice.writeFailed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定を保存できませんでした。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

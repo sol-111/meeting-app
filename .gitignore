@@ -1,0 +1,6 @@
+.build/
+dist/
+*.profraw
+.swiftpm/
+.claude/
+.DS_Store
