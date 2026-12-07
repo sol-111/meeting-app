@@ -167,6 +167,7 @@ public struct SelfProfileSection: View {
             }
         }
         .task { await store.send(.task).finish() }
+        .onDisappear { if store.notice != nil { store.send(.noticeDismissed) } }
         .sheet(item: $cropping) { item in
             AvatarCropSheet(image: item.image) { jpeg in
                 cropping = nil

@@ -31,10 +31,12 @@ private struct Broken: Error {}
     }
 
     @Test func 名前を決めると保存しtxtを書き直して会議を読み直させる() async {
+        let clock = TestClock()
         let saved = LockIsolated<[String?]>([])
         let store = TestStore(initialState: ProfileFeature.State(loaded: true)) {
             ProfileFeature()
         } withDependencies: {
+            $0.continuousClock = clock
             $0.meeting.saveSelfName = { name in
                 saved.withValue { $0.append(name) }
                 return 3
@@ -49,6 +51,8 @@ private struct Broken: Error {}
             $0.notice = .nameSaved(rewritten: 3)
         }
         await store.receive(.delegate(.nameChanged))
+        await clock.advance(by: ProfileFeature.noticeDuration)
+        await store.receive(\.noticeDismissed) { $0.notice = nil }
         #expect(saved.value == ["清野"])
         // 変わっていなければ保存しない
         await store.send(.nameCommitted)
@@ -77,11 +81,13 @@ private struct Broken: Error {}
     }
 
     @Test func アイコンを替えると保存し外すと初めのアイコンに戻す() async {
+        let clock = TestClock()
         let written = LockIsolated<[Data]>([])
         let removed = LockIsolated(0)
         let store = TestStore(initialState: ProfileFeature.State(loaded: true)) {
             ProfileFeature()
         } withDependencies: {
+            $0.continuousClock = clock
             $0.meeting.saveAvatar = { data in written.withValue { $0.append(data) } }
             $0.meeting.removeAvatar = { removed.withValue { $0 += 1 } }
         }
@@ -99,6 +105,8 @@ private struct Broken: Error {}
             $0.notice = .avatarRemoved
         }
         await store.send(.avatarFailed(.tooLarge)) { $0.notice = .avatarFailed(.tooLarge) }
+        await clock.advance(by: ProfileFeature.noticeDuration)
+        await store.send(.noticeDismissed) { $0.notice = nil }
         #expect(written.value == [Self.jpeg])
         #expect(removed.value == 1)
     }

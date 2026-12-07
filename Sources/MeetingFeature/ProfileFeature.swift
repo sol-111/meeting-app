@@ -70,6 +70,19 @@ public struct ProfileFeature: Sendable {
     }
 
     @Dependency(\.meeting) var meeting
+    @Dependency(\.continuousClock) var clock
+
+    /// できたことの知らせは少しで消す（失敗の知らせは、次の操作か設定を閉じるまで残す）
+    public static let noticeDuration: Duration = .seconds(4)
+    private enum CancelID { case notice }
+
+    private func dismissNoticeLater() -> Effect<Action> {
+        .run { [clock] send in
+            try await clock.sleep(for: Self.noticeDuration)
+            await send(.noticeDismissed)
+        }
+        .cancellable(id: CancelID.notice, cancelInFlight: true)
+    }
 
     public init() {}
 
@@ -121,7 +134,7 @@ public struct ProfileFeature: Sendable {
                 state.savedName = name
                 state.name = name ?? ""
                 state.notice = .nameSaved(rewritten: rewritten)
-                return .send(.delegate(.nameChanged))
+                return .merge(.send(.delegate(.nameChanged)), dismissNoticeLater())
 
             case let .avatarRendered(jpeg):
                 return .run { [meeting] send in
@@ -136,7 +149,7 @@ public struct ProfileFeature: Sendable {
 
             case let .avatarFailed(failure):
                 state.notice = .avatarFailed(failure)
-                return .none
+                return .cancel(id: CancelID.notice)
 
             case .avatarRemoveTapped:
                 guard state.avatar != nil else { return .none }
@@ -154,17 +167,17 @@ public struct ProfileFeature: Sendable {
                 state.avatar = jpeg
                 state.revision += 1
                 state.notice = jpeg == nil ? .avatarRemoved : .avatarSaved
-                return .none
+                return dismissNoticeLater()
 
             case .writeFailed:
                 state.saving = false
                 state.name = state.savedName ?? ""
                 state.notice = .writeFailed
-                return .none
+                return .cancel(id: CancelID.notice)
 
             case .noticeDismissed:
                 state.notice = nil
-                return .none
+                return .cancel(id: CancelID.notice)
 
             case .delegate:
                 return .none
