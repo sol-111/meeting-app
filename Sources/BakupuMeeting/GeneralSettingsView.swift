@@ -18,6 +18,7 @@ struct GeneralSettingsView: View {
 
     var body: some View {
         Form {
+            SelfProfileSection(store: store.scope(state: \.profile, action: \.profile))
             Toggle(MeetingText.loginItem.text, isOn: Binding(get: { launchAtLogin }, set: { change($0) }))
             Text(MeetingText.loginItemHint.text).font(.callout).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
             if status == .requiresApproval {

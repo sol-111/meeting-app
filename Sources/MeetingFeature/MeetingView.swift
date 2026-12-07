@@ -33,10 +33,11 @@ struct TranscriptList: View {
                         ForEach(Channel.allCases, id: \.self) { channel in
                             if let partial = store.partials[channel] {
                                 let speaker = SpeakerLabel(channel: channel, number: nil)
-                                let name = speaker.name(.live)
+                                let name = liveName(speaker)
                                 TranscriptRow(
                                     name: name, initial: MeetingDisplay.speakerInitial(name, speaker: speaker),
-                                    color: SpeakerStyle.color(speaker), time: MeetingText.transcriptSpeaking.text, dim: true
+                                    color: SpeakerStyle.color(speaker), time: MeetingText.transcriptSpeaking.text, dim: true,
+                                    isSelf: speaker.channel == .me
                                 ) {
                                     TranscriptBodyText(text: partial, dim: true)
                                 }
@@ -72,15 +73,21 @@ struct TranscriptList: View {
         .padding(.top, 20)
     }
 
+    /// 会議中の話者の名前（自分は設定の名前）
+    private func liveName(_ speaker: SpeakerLabel) -> String {
+        speaker.channel == .me ? store.profile.displayName : speaker.name(.live)
+    }
+
     private func line(_ utterance: Utterance, number: Int) -> some View {
-        let name = utterance.speaker.name(.live)
+        let name = liveName(utterance.speaker)
         return TranscriptRow(
             name: name,
             initial: MeetingDisplay.speakerInitial(name, speaker: utterance.speaker),
             color: SpeakerStyle.color(utterance.speaker),
             time: LineNumbering.clock(utterance.start),
             number: numbered ? number : nil,
-            highlighted: numbered && store.liveHighlighted.contains(number)
+            highlighted: numbered && store.liveHighlighted.contains(number),
+            isSelf: utterance.speaker.channel == .me
         ) {
             TranscriptBodyText(text: utterance.text)
             if let translated = store.translation.lines[utterance.id] {
@@ -378,13 +385,32 @@ struct SpeakerNamingSheet: View {
                                 VStack(alignment: .leading, spacing: 4) {
                                     HStack {
                                         Text(sample.label.name(.final)).bold().frame(width: 90, alignment: .leading)
-                                        TextField(
-                                            MeetingText.namingPlaceholder.text,
-                                            text: Binding(
-                                                get: { store.naming?.drafts[sample.label] ?? "" },
-                                                set: { store.send(.nameEdited(sample.label, $0)) }
+                                        if naming.selfLabel == sample.label {
+                                            HStack(spacing: 8) {
+                                                SelfAvatarView(size: 20)
+                                                Text(store.profile.displayName).foregroundStyle(MeetingTheme.text)
+                                            }
+                                            .frame(maxWidth: .infinity, alignment: .leading)
+                                            .accessibilityElement(children: .combine)
+                                        } else {
+                                            TextField(
+                                                MeetingText.namingPlaceholder.text,
+                                                text: Binding(
+                                                    get: { store.naming?.drafts[sample.label] ?? "" },
+                                                    set: { store.send(.nameEdited(sample.label, $0)) }
+                                                )
                                             )
-                                        )
+                                        }
+                                        if VoiceSelfNaming.isTarget(sample.label.channel) {
+                                            let isSelf = naming.selfLabel == sample.label
+                                            Button(MeetingText.namingThisIsMe.text, systemImage: isSelf ? "person.crop.circle.fill.badge.checkmark" : "person.crop.circle") {
+                                                store.send(.namingSelfToggled(sample.label))
+                                            }
+                                            .buttonStyle(GhostButtonStyle())
+                                            .foregroundStyle(isSelf ? MeetingTheme.accent : MeetingTheme.body)
+                                            .help(MeetingText.namingThisIsMeHelp.text)
+                                            .accessibilityValue(isSelf ? MeetingText.toggleOn.text : MeetingText.toggleOff.text)
+                                        }
                                     }
                                     ForEach(Array(sample.texts.enumerated()), id: \.offset) { _, text in
                                         Text(text).font(.caption).foregroundStyle(.secondary).lineLimit(2)

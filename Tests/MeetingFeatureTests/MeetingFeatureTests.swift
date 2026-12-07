@@ -545,19 +545,20 @@ import TranscriptDomain
             $0.meeting.meetings = { [] }
         }
         await store.send(.namingTapped("a"))
+        // 自分の欄は出さない（自分の名前は設定で全部の会議に共通）。前に付けた自分の名前は消さずに残す
         await store.receive(\.namingLoaded) {
             $0.naming = MeetingFeature.Naming(
                 meetingID: "a",
-                samples: [SpeakerSample(label: .me, texts: ["はい"]), SpeakerSample(label: remote1, texts: ["どうも"])],
-                drafts: [.me: "村本"]
+                samples: [SpeakerSample(label: remote1, texts: ["どうも"])],
+                drafts: [.me: "村本"],
+                base: SpeakerNames([.me: "村本"])
             )
         }
         await store.send(.nameEdited(remote1, " 山田 ")) { $0.naming?.drafts[remote1] = " 山田 " }
-        await store.send(.nameEdited(.me, "")) { $0.naming?.drafts[.me] = "" }
         await store.send(.namingSaveTapped)
         await store.receive(\.namingSaved) { $0.naming = nil }
         await store.receive(\.meetingsLoaded) { $0.meetings = [] }
-        #expect(saved.value == SpeakerNames([remote1: "山田"]))
+        #expect(saved.value == SpeakerNames([.me: "村本", remote1: "山田"]))
     }
 
     @Test func 名前を保存できなければ知らせ録音中の会議は開かない() async {

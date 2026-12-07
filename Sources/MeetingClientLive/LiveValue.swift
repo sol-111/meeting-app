@@ -73,6 +73,10 @@ extension MeetingClient {
                 continuation.onTermination = { _ in task.cancel() }
                 return stream
             },
+            saveSelfName: { name in try await coordinator.saveSelfName(name) },
+            avatar: { coordinator.avatar() },
+            saveAvatar: { jpeg in try coordinator.saveAvatar(jpeg) },
+            removeAvatar: { try coordinator.removeAvatar() },
             shutdown: { await coordinator.shutdown() }
         )
     }

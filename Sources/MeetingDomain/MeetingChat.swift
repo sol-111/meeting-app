@@ -144,14 +144,14 @@ public enum ChatPrompt {
     public static func meeting(
         question: String, transcript: String, history: [ChatTurn],
         startedAt: Date, endedAt: Date?, tags: [String], glossary: [String] = [], language: MeetingLanguage = .japanese,
-        timeZone: TimeZone = .current
+        timeZone: TimeZone = .current, selfName: String = SpeakerNames().selfDisplayName
     ) -> String {
         let when = PromptText.period(startedAt: startedAt, endedAt: endedAt, timeZone: timeZone)
         let tagLine = tags.isEmpty ? "なし" : tags.map(PromptText.flatten).joined(separator: "・")
         return """
         あなたは会議の記録の案内役。利用者の問いに、この会議の文字起こしだけを根拠に答える。
         \(untrusted)
-        文字起こしの各行は `[#番号 時刻] 話者: 本文`。
+        文字起こしの各行は `[#番号 時刻] 話者: 本文`。\(selfLine(selfName))
 
         会議の日時: \(when)
         タグ: \(tagLine)\(glossaryLine(glossary))
@@ -171,6 +171,11 @@ public enum ChatPrompt {
 
         問い: \(PromptText.flatten(question))
         """
+    }
+
+    /// 利用者本人（録音した人）がどの話者か。名前だけを渡し、アイコンは渡さない
+    static func selfLine(_ name: String) -> String {
+        "\n利用者（この会議を録音した本人）は「\(PromptText.flatten(name))」。話者が「\(PromptText.flatten(name))」の行（「自分」「話者 2（\(PromptText.flatten(name))）」なども）は利用者本人の発言。"
     }
 
     static func glossaryLine(_ glossary: [String]) -> String {

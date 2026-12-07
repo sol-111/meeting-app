@@ -172,7 +172,8 @@ public actor MeetingChatEngine {
             question: question,
             transcript: LineNumbering.render(lines, naming: source.naming, names: meta.speakerNames),
             history: history, startedAt: meta.startedAt, endedAt: meta.endedAt, tags: meta.setup.tags,
-            glossary: glossary.map(\.term), language: meta.setup.language, timeZone: context.timeZone
+            glossary: glossary.map(\.term), language: meta.setup.language, timeZone: context.timeZone,
+            selfName: meta.speakerNames.selfDisplayName
         )
         let run = try await run(prompt, stage: .chat, scope: id, costTo: id)
         let reply: (answer: String, refs: [ChatRef])
@@ -201,6 +202,8 @@ public actor MeetingChatEngine {
         }
         let lines = material.lines
         guard !lines.isEmpty else { throw .emptyTranscript }
+        var material = material
+        material.meta.speakerNames.selfName = store.preferences().selfName
         let prompt = ChatPrompt.live(question: question, material: material, history: history, timeZone: context.timeZone)
         let run = try await run(prompt, stage: .liveChat, scope: id, costTo: id, onCost: onCost)
         let reply: (answer: String, refs: [ChatRef])
@@ -242,7 +245,9 @@ public actor MeetingChatEngine {
         guard !lines.isEmpty else { throw .emptyTranscript }
         let prompt = GlossaryCandidates.prompt(
             transcript: LineNumbering.render(lines, naming: .final, names: meta.speakerNames),
-            tags: meta.setup.tags, speakers: meta.speakerNames.names.values.sorted(), known: glossary.map(\.term)
+            tags: meta.setup.tags,
+            speakers: Set(meta.speakerNames.names.keys.map { meta.speakerNames.name(for: $0, .final) } + [meta.speakerNames.selfDisplayName]).sorted(),
+            known: glossary.map(\.term)
         )
         let run = try await run(prompt, stage: .glossaryCandidates, scope: scope, costTo: id)
         let items: [GlossaryCandidate]

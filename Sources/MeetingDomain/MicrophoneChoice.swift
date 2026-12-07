@@ -105,10 +105,13 @@ public struct MeetingPreferences: Codable, Equatable, Sendable {
     public var detection: MeetingDetectionSettings
     public var hotkeys: HotkeySettings
     public var floatingWhileRecording: Bool
+    /// 自分の名前（全部の会議で共通。空なら nil で「自分」と出す）
+    public var selfName: String?
 
     public init(
         microphone: MicrophoneChoice = .auto, language: MeetingLanguage = .japanese, translate: Bool = false,
-        detection: MeetingDetectionSettings = MeetingDetectionSettings(), hotkeys: HotkeySettings = HotkeySettings(), floatingWhileRecording: Bool = false
+        detection: MeetingDetectionSettings = MeetingDetectionSettings(), hotkeys: HotkeySettings = HotkeySettings(), floatingWhileRecording: Bool = false,
+        selfName: String? = nil
     ) {
         self.microphone = microphone
         self.language = language
@@ -116,11 +119,12 @@ public struct MeetingPreferences: Codable, Equatable, Sendable {
         self.detection = detection
         self.hotkeys = hotkeys
         self.floatingWhileRecording = floatingWhileRecording
+        self.selfName = selfName.flatMap(SpeakerNames.normalize)
     }
 
-    /// 前の版の設定にある議事録の型・整形・自分の名前のキーは読まずに捨てる
+    /// 前の版の設定にある議事録の型・整形・自分の名前と別名（`selfNames`）のキーは読まずに捨てる。今の自分の名前は `selfName`
     enum CodingKeys: String, CodingKey {
-        case microphone, language, translate, detection, hotkeys, floatingWhileRecording
+        case microphone, language, translate, detection, hotkeys, floatingWhileRecording, selfName
     }
 
     public init(from decoder: any Decoder) throws {
@@ -131,6 +135,7 @@ public struct MeetingPreferences: Codable, Equatable, Sendable {
         detection = (try? c.decodeIfPresent(MeetingDetectionSettings.self, forKey: .detection)) ?? MeetingDetectionSettings()
         hotkeys = (try? c.decodeIfPresent(HotkeySettings.self, forKey: .hotkeys)) ?? HotkeySettings()
         floatingWhileRecording = (try? c.decodeIfPresent(Bool.self, forKey: .floatingWhileRecording)) ?? false
+        selfName = (try? c.decodeIfPresent(String.self, forKey: .selfName))?.flatMap(SpeakerNames.normalize)
     }
 
     public static func encode(_ preferences: Self) throws -> Data {

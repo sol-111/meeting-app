@@ -61,6 +61,12 @@ public struct MeetingClient: Sendable {
     public var clearVoice: @Sendable () async throws -> VoiceStatus
     /// 選んでいるマイクで録って自分の声を覚える（進みと結果を流す）
     public var enrollVoice: @Sendable () async -> AsyncStream<VoiceEnrollEvent> = { AsyncStream { $0.finish() } }
+    /// 設定の自分の名前を変え、できている transcript.txt を書き直す（書き直した会議の数を返す）
+    public var saveSelfName: @Sendable (_ name: String?) async throws -> Int
+    /// 自分のアイコン（256×256 の JPEG）。無ければ nil
+    public var avatar: @Sendable () async -> Data? = { nil }
+    public var saveAvatar: @Sendable (_ jpeg: Data) async throws -> Void
+    public var removeAvatar: @Sendable () async throws -> Void
     public var shutdown: @Sendable () async -> Void
 }
 

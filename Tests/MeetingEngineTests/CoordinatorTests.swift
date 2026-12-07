@@ -1112,6 +1112,8 @@ final class TestClock: Sendable {
 
     @Test func 話者に名前を付けるとtranscript_txtを名前で作り直す() async throws {
         let c = coordinator(mic: PushSource(), remote: PushSource())
+        // 自分の名前は設定（全部の会議で共通）。会議ごとに付けた自分の名前は使わない
+        try store.updatePreferences { $0.selfName = "村本" }
         let meta = try store.create(setup: MeetingSetup(scene: .web), at: clock.now)
         let lines = [
             Utterance(speaker: .me, start: 0, end: 1, text: "はい"),
@@ -1121,12 +1123,15 @@ final class TestClock: Sendable {
         try store.write(Data(try lines.map(TranscriptLog.line).joined(separator: "\n").utf8), to: meta.id, .transcript)
         try store.write(Data("古い".utf8), to: meta.id, .transcriptText)
 
-        let names = SpeakerNames([.me: "村本", SpeakerLabel(channel: .remote, number: 1): "山田"])
+        let names = SpeakerNames([.me: "別の名前", SpeakerLabel(channel: .remote, number: 1): "山田"])
         try await c.setSpeakerNames(meta.id, names)
         #expect(String(decoding: try store.read(meta.id, .transcriptText), as: UTF8.self) == "村本: はい\n山田: どうも\n相手 2: よろしく")
-        #expect(try store.meta(meta.id).speakerNames == names)
+        #expect(try store.meta(meta.id).speakerNames.names == names.names)
 
-        // 名前を外せば元の呼び名に戻る
+        // 名前を外せば元の呼び名に戻る（自分は設定の名前のまま）
+        try await c.setSpeakerNames(meta.id, SpeakerNames())
+        #expect(String(decoding: try store.read(meta.id, .transcriptText), as: UTF8.self) == "村本: はい\n相手 1: どうも\n相手 2: よろしく")
+        try store.updatePreferences { $0.selfName = nil }
         try await c.setSpeakerNames(meta.id, SpeakerNames())
         #expect(String(decoding: try store.read(meta.id, .transcriptText), as: UTF8.self) == "自分: はい\n相手 1: どうも\n相手 2: よろしく")
     }
@@ -1176,7 +1181,8 @@ final class TestClock: Sendable {
             Utterance(speaker: SpeakerLabel(channel: .remote, number: nil), start: 1, end: 2, text: "どうも"),
         ]
         try store.write(Data(try lines.map(TranscriptLog.line).joined(separator: "\n").utf8), to: meta.id, .liveTranscript)
-        try await c.setSpeakerNames(meta.id, SpeakerNames([.me: "村本"]))
+        try store.updatePreferences { $0.selfName = "村本" }
+        try await c.setSpeakerNames(meta.id, SpeakerNames())
         #expect(String(decoding: try store.read(meta.id, .transcriptText), as: UTF8.self) == "村本: はい\n相手: どうも")
     }
 

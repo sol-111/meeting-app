@@ -32,6 +32,7 @@ public struct MeetingRoomWindow: View {
             }
         }
         .meetingToast(store, at: .room(id))
+        .selfProfile(store)
         .background(MeetingTheme.background)
         .foregroundStyle(MeetingTheme.text)
         .background(WindowSharingNone())
@@ -126,18 +127,26 @@ struct TranscriptRow<Content: View>: View {
     var edited = false
     var highlighted = false
     var dim = false
+    /// 自分の行（丸に自分のアイコンを出す）
+    var isSelf = false
     @ViewBuilder var content: Content
     @State private var hovering = false
 
     var body: some View {
         HStack(alignment: .top, spacing: 14) {
-            Text(initial)
-                .font(.system(size: 13, weight: .semibold))
-                .foregroundStyle(MeetingTheme.onAccent)
-                .frame(width: 30, height: 30)
-                .background(color, in: .circle)
-                .opacity(dim ? 0.5 : 1)
-                .accessibilityHidden(true)
+            Group {
+                if isSelf {
+                    SelfAvatarView(size: 30)
+                } else {
+                    Text(initial)
+                        .font(.system(size: 13, weight: .semibold))
+                        .foregroundStyle(MeetingTheme.onAccent)
+                        .frame(width: 30, height: 30)
+                        .background(color, in: .circle)
+                }
+            }
+            .opacity(dim ? 0.5 : 1)
+            .accessibilityHidden(true)
             VStack(alignment: .leading, spacing: 4) {
                 HStack(alignment: .firstTextBaseline, spacing: 10) {
                     Text(name)

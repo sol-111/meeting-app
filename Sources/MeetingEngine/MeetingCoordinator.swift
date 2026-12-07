@@ -845,6 +845,42 @@ public actor MeetingCoordinator {
         try env.store.updatePreferences { $0.floatingWhileRecording = on }
     }
 
+    /// 自分の名前を変え、できている `transcript.txt` を新しい名前で書き直す。録音中・止めている途中・確定版を作っている会議は飛ばす
+    /// （それらは確定版ができたときに書く）。書き直した数を返す
+    public func saveSelfName(_ name: String?) async throws(MeetingStore.Failure) -> Int {
+        let next = name.flatMap(SpeakerNames.normalize)
+        try env.store.updatePreferences { $0.selfName = next }
+        var written = 0
+        var skipped = 0
+        for summary in env.store.list() where env.store.exists(summary.id, .transcriptText) {
+            let busy = await finalizer.isBusy(summary.id)
+            if busy || isLocked(summary.id) {
+                skipped += 1
+                continue
+            }
+            do {
+                try env.store.writeTranscriptText(env.store.meta(summary.id))
+                written += 1
+            } catch {
+                skipped += 1
+            }
+        }
+        Self.log.notice("自分の名前を変えたので transcript.txt を書き直しました: \(written, privacy: .public) 件（飛ばした \(skipped, privacy: .public) 件）")
+        return written
+    }
+
+    public nonisolated func avatar() -> Data? {
+        env.store.avatar()
+    }
+
+    public nonisolated func saveAvatar(_ jpeg: Data) throws(MeetingStore.Failure) {
+        try env.store.saveAvatar(jpeg)
+    }
+
+    public nonisolated func removeAvatar() throws(MeetingStore.Failure) {
+        try env.store.removeAvatar()
+    }
+
     public func shutdown() async {
         await stop(.appQuit)
         await finalizer.cancelAll()

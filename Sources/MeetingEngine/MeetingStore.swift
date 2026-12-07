@@ -52,8 +52,9 @@ public struct MeetingStore: Sendable {
             Self.log.error("会議フォルダを作れません: \(String(describing: type(of: error)), privacy: .public)")
             throw .write
         }
-        let meta = MeetingMeta(id: id, setup: setup, startedAt: date)
+        var meta = MeetingMeta(id: id, setup: setup, startedAt: date)
         try save(meta)
+        meta.speakerNames.selfName = preferences().selfName
         return meta
     }
 
@@ -72,9 +73,16 @@ public struct MeetingStore: Sendable {
     }
 
     public func meta(_ id: String) throws(Failure) -> MeetingMeta {
+        try meta(id, selfName: preferences().selfName)
+    }
+
+    /// 読んだ記録に設定の自分の名前を入れる（記録には書かない。多くの会議を読むときは 1 度だけ設定を読んで渡す）
+    private func meta(_ id: String, selfName: String?) throws(Failure) -> MeetingMeta {
         let source = try url(id, .meta)
         do {
-            return try MeetingMeta.decode(Data(contentsOf: source))
+            var meta = try MeetingMeta.decode(Data(contentsOf: source))
+            meta.speakerNames.selfName = selfName
+            return meta
         } catch {
             throw .notFound
         }
@@ -82,17 +90,21 @@ public struct MeetingStore: Sendable {
 
     public func update(_ id: String, _ change: (inout MeetingMeta) -> Void) throws(Failure) -> MeetingMeta {
         try Self.metaLock.withLock { _ throws(Failure) -> MeetingMeta in
-            var meta = try self.meta(id)
+            let selfName = preferences().selfName
+            var meta = try self.meta(id, selfName: selfName)
             change(&meta)
             try writeMeta(meta)
+            // 名前を丸ごと差し替えても、読む側には設定の自分の名前を入れて返す
+            meta.speakerNames.selfName = selfName
             return meta
         }
     }
 
     public func list() -> [MeetingSummary] {
-        existingIDs().compactMap { id in
+        let selfName = preferences().selfName
+        return existingIDs().compactMap { id in
             do {
-                let meta = try self.meta(id)
+                let meta = try self.meta(id, selfName: selfName)
                 return MeetingSummary(meta: meta, hasAudio: hasAudio(id), minutesTitle: minutesTitle(id))
             } catch {
                 Self.log.warning("会議の記録を読めないフォルダを飛ばしました")
@@ -268,7 +280,9 @@ public struct MeetingStore: Sendable {
             Self.log.error("書き起こしを読めません")
             throw .notFound
         }
-        let text = TranscriptLog.minutesText(glossaryReplace(for: meta.setup.tags).apply(utterances), naming: currentSource(meta.id).naming, names: meta.speakerNames)
+        var names = meta.speakerNames
+        names.selfName = preferences().selfName
+        let text = TranscriptLog.minutesText(glossaryReplace(for: meta.setup.tags).apply(utterances), naming: currentSource(meta.id).naming, names: names)
         try write(Data(text.utf8), to: meta.id, .transcriptText)
     }
 
@@ -325,6 +339,35 @@ public struct MeetingStore: Sendable {
 
     public var preferencesURL: URL {
         root.appending(path: "preferences.json", directoryHint: .notDirectory)
+    }
+
+    /// 自分のアイコン（置き場の根の `profile/avatar.jpg`。256×256 の JPEG、写真の付帯情報なし）
+    public var avatarURL: URL {
+        root.appending(path: "profile", directoryHint: .isDirectory).appending(path: "avatar.jpg", directoryHint: .notDirectory)
+    }
+
+    public func avatar() -> Data? {
+        try? Data(contentsOf: avatarURL)
+    }
+
+    public func saveAvatar(_ data: Data) throws(Failure) {
+        do {
+            try FileManager.default.createDirectory(at: avatarURL.deletingLastPathComponent(), withIntermediateDirectories: true)
+            try data.write(to: avatarURL, options: .atomic)
+        } catch {
+            Self.log.error("自分のアイコンを書けません: \(String(describing: type(of: error)), privacy: .public)")
+            throw .write
+        }
+    }
+
+    public func removeAvatar() throws(Failure) {
+        guard FileManager.default.fileExists(atPath: avatarURL.path) else { return }
+        do {
+            try FileManager.default.removeItem(at: avatarURL)
+        } catch {
+            Self.log.error("自分のアイコンを消せません: \(String(describing: type(of: error)), privacy: .public)")
+            throw .write
+        }
     }
 
     public func preferences() -> MeetingPreferences {

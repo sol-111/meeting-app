@@ -255,7 +255,11 @@ struct NumberedTranscript: View {
             speaker = selected ? nil : share.speaker
         } label: {
             HStack(spacing: 7) {
-                Circle().fill(SpeakerStyle.color(share.speaker)).frame(width: 10, height: 10)
+                if data.names.isSelf(share.speaker) {
+                    SelfAvatarView(size: 16)
+                } else {
+                    Circle().fill(SpeakerStyle.color(share.speaker)).frame(width: 10, height: 10)
+                }
                 Text(name).lineLimit(1)
                 if share.speaker == automaticSelf {
                     Text(MeetingText.voiceAutomatic.text)
@@ -364,12 +368,7 @@ struct TranscriptGroupView: View {
 
     var body: some View {
         HStack(alignment: .top, spacing: 14) {
-            Text(MeetingDisplay.speakerInitial(name, speaker: group.speaker))
-                .font(.system(size: 12, weight: .semibold))
-                .foregroundStyle(MeetingTheme.onAccent)
-                .frame(width: 30, height: 30)
-                .background(SpeakerStyle.color(group.speaker), in: .circle)
-                .accessibilityHidden(true)
+            SpeakerAvatar(speaker: group.speaker, name: name, isSelf: data.names.isSelf(group.speaker))
             VStack(alignment: .leading, spacing: 6) {
                 HStack(alignment: .firstTextBaseline, spacing: 10) {
                     Text(name).font(.system(size: 13, weight: .semibold)).foregroundStyle(MeetingTheme.text)

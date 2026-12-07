@@ -17,21 +17,47 @@ public struct MeetingFeature: Sendable {
 
     private static let log = AppLog.logger("MeetingFeature")
 
+    /// 話者に名前を付ける欄。自分（マイク）の欄は出さない（自分の名前は設定の「自分」で全部の会議に共通）。
+    /// 対面・会議室の話者には「これは自分」を出す（1 つの会議で自分は 1 人）
     public struct Naming: Equatable, Sendable {
         public var meetingID: String
         public var samples: [SpeakerSample]
         public var drafts: [SpeakerLabel: String]
+        /// 欄に出さない話者の今の名前（前に会議ごとに付けた自分の名前など）。保存しても消さない
+        public var base: SpeakerNames
 
-        public init(meetingID: String, samples: [SpeakerSample], drafts: [SpeakerLabel: String]) {
+        public init(meetingID: String, samples: [SpeakerSample], drafts: [SpeakerLabel: String], base: SpeakerNames = SpeakerNames()) {
             self.meetingID = meetingID
-            self.samples = samples
+            self.samples = samples.filter { $0.label.channel != .me }
             self.drafts = drafts
+            self.base = base
+        }
+
+        /// 「これは自分」の話者
+        public var selfLabel: SpeakerLabel? {
+            samples.first { VoiceSelfNaming.isTarget($0.label.channel) && VoiceSelfNaming.isSelf(drafts[$0.label]) }?.label
         }
 
         public var names: SpeakerNames {
-            var names = SpeakerNames()
+            var names = base
             for sample in samples { names.set(sample.label, drafts[sample.label] ?? "") }
+            // 設定の名前と同じ名前を対面の話者に打ったときも、自分の印にする（声を覚えるため）
+            if let selfName = base.selfName.flatMap(SpeakerNames.normalize), selfLabel == nil,
+               let typed = samples.first(where: { VoiceSelfNaming.isTarget($0.label.channel) && drafts[$0.label].flatMap(SpeakerNames.normalize) == selfName }) {
+                names.markSelf(typed.label)
+            }
             return names
+        }
+
+        /// 「これは自分」を押した（もう一度押すと外す）。ほかの話者に付いていた自分の印は外す
+        public mutating func toggleSelf(_ label: SpeakerLabel) {
+            guard VoiceSelfNaming.isTarget(label.channel) else { return }
+            if selfLabel == label {
+                drafts[label] = ""
+                return
+            }
+            for sample in samples where VoiceSelfNaming.isSelf(drafts[sample.label]) { drafts[sample.label] = "" }
+            drafts[label] = VoiceSelfNaming.name
         }
     }
 
@@ -126,6 +152,8 @@ public struct MeetingFeature: Sendable {
         public var liveMeetingID: String?
         public var glossary = GlossaryFeature.State()
         public var voice = VoiceFeature.State()
+        /// 自分の名前とアイコン（設定の「自分」）
+        public var profile = ProfileFeature.State()
         public var search = Search()
         public var liveChat = ChatPanel()
         /// 録音中の Ask の根拠として光らせている行
@@ -232,6 +260,7 @@ public struct MeetingFeature: Sendable {
         case namingLoaded(id: String, utterances: [Utterance])
         case nameEdited(SpeakerLabel, String)
         case namingSaveTapped
+        case namingSelfToggled(SpeakerLabel)
         case namingCancelled
         case namingSaved
         case namingFailed
@@ -249,6 +278,7 @@ public struct MeetingFeature: Sendable {
 
         case glossary(GlossaryFeature.Action)
         case voice(VoiceFeature.Action)
+        case profile(ProfileFeature.Action)
         case search(SearchAction)
         case chat(ChatAction)
         case translation(TranslationAction)
@@ -277,6 +307,9 @@ public struct MeetingFeature: Sendable {
         }
         Scope(state: \.voice, action: \.voice) {
             VoiceFeature()
+        }
+        Scope(state: \.profile, action: \.profile) {
+            ProfileFeature()
         }
         Reduce { state, action in
             switch action {
@@ -597,12 +630,18 @@ public struct MeetingFeature: Sendable {
                 }
 
             case let .namingLoaded(id, utterances):
-                let current = state.meetings.first { $0.id == id }?.meta.speakerNames ?? SpeakerNames()
-                state.naming = Naming(meetingID: id, samples: SpeakerNames.samples(utterances), drafts: current.names)
+                var current = state.meetings.first { $0.id == id }?.meta.speakerNames ?? SpeakerNames()
+                current.selfName = state.profile.savedName
+                let kept = SpeakerNames(current.names.filter { $0.key.channel == .me }, selfName: current.selfName)
+                state.naming = Naming(meetingID: id, samples: SpeakerNames.samples(utterances), drafts: current.names, base: kept)
                 return .none
 
             case let .nameEdited(label, text):
                 state.naming?.drafts[label] = text
+                return .none
+
+            case let .namingSelfToggled(label):
+                state.naming?.toggleSelf(label)
                 return .none
 
             case .namingSaveTapped:
@@ -726,6 +765,9 @@ public struct MeetingFeature: Sendable {
 
         case .glossary(.saved), .glossary(.changed):
             return .merge(state.rooms.ids.map(loadRoom))
+
+        case .profile(.delegate(.nameChanged)):
+            return .merge([reload()] + state.rooms.ids.map(loadRoom))
 
         default:
             return .none

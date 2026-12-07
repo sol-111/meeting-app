@@ -43,9 +43,17 @@ public enum LineNumbering {
 
     public static func line(_ line: NumberedLine, naming: SpeakerNaming, names: SpeakerNames) -> String {
         let label = line.utterance.speaker
-        let speaker = names.names[label].map { "\(label.name(naming))（\($0)）" } ?? label.name(naming)
+        let speaker = Self.speaker(label, naming: naming, names: names)
         let text = line.utterance.text.components(separatedBy: .newlines).joined(separator: " ")
         return "[#\(line.number) \(clock(line.utterance.start))] \(speaker): \(text)"
+    }
+
+    /// 行の頭の話者。名前があれば「相手 1（佐藤）」。自分の話者は設定の名前（「自分（清野）」「話者 2（清野）」）
+    static func speaker(_ label: SpeakerLabel, naming: SpeakerNaming, names: SpeakerNames) -> String {
+        let base = label.name(naming)
+        let name = names.isSelf(label) ? names.selfDisplayName : names.names[label]
+        guard let name, name != base else { return base }
+        return "\(base)（\(name)）"
     }
 
     public static func render(_ lines: [NumberedLine], naming: SpeakerNaming, names: SpeakerNames) -> String {

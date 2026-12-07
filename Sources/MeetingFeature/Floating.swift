@@ -67,13 +67,15 @@ public enum FloatingWarning: Equatable, Sendable {
 public enum FloatingSummary {
     public static let finishedLines = 2
 
-    public static func lines(_ utterances: [Utterance], partials: [Channel: String]) -> [FloatingLine] {
+    /// `selfName` は設定の自分の名前（マイクの行に出す）
+    public static func lines(_ utterances: [Utterance], partials: [Channel: String], selfName: String = VoiceSelfNaming.name) -> [FloatingLine] {
+        func name(_ label: SpeakerLabel) -> String { label.channel == .me ? selfName : label.name(.live) }
         let finished = utterances.suffix(finishedLines).map {
-            FloatingLine(id: $0.id.uuidString, speaker: $0.speaker.name(.live), text: $0.text, partial: false)
+            FloatingLine(id: $0.id.uuidString, speaker: name($0.speaker), text: $0.text, partial: false)
         }
         let speaking = Channel.allCases.compactMap { channel -> FloatingLine? in
             guard let text = partials[channel], !text.isEmpty else { return nil }
-            return FloatingLine(id: "partial-\(channel)", speaker: SpeakerLabel(channel: channel, number: nil).name(.live), text: text, partial: true)
+            return FloatingLine(id: "partial-\(channel)", speaker: name(SpeakerLabel(channel: channel, number: nil)), text: text, partial: true)
         }
         return finished + speaking.prefix(1)
     }

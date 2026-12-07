@@ -2597,6 +2597,28 @@
         }
       }
     },
+    "meeting.naming.thisIsMe": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "これは自分"
+          }
+        }
+      }
+    },
+    "meeting.naming.thisIsMeHelp": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この話者を自分にします（設定の名前とアイコンで出し、その声を覚えます）。もう一度押すと外します"
+          }
+        }
+      }
+    },
     "meeting.nav.allMeetings": {
       "extractionState": "manual",
       "localizations": {
@@ -2890,6 +2912,215 @@
           "stringUnit": {
             "state": "translated",
             "value": "録音ファイルに書けませんでした。録音が欠けています"
+          }
+        }
+      }
+    },
+    "meeting.profile.avatar": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自分のアイコン"
+          }
+        }
+      }
+    },
+    "meeting.profile.avatarDropHelp": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "画像をここにドラッグ"
+          }
+        }
+      }
+    },
+    "meeting.profile.avatarHint": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正方形に切り抜き、256×256 に縮めて保存します（数十 KB）。写真の撮影場所などの情報は残しません。アイコンに画像をドラッグしても選べます。"
+          }
+        }
+      }
+    },
+    "meeting.profile.avatarPick": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "画像を選ぶ…"
+          }
+        }
+      }
+    },
+    "meeting.profile.avatarRemove": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アイコンを外す"
+          }
+        }
+      }
+    },
+    "meeting.profile.avatarRemoved": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "初めのアイコンに戻しました"
+          }
+        }
+      }
+    },
+    "meeting.profile.avatarSaved": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アイコンを替えました"
+          }
+        }
+      }
+    },
+    "meeting.profile.avatarTooLarge": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "50 MB より大きい画像は使えません"
+          }
+        }
+      }
+    },
+    "meeting.profile.avatarUnreadable": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この画像は読めませんでした（JPEG・PNG・HEIC を選んでください）"
+          }
+        }
+      }
+    },
+    "meeting.profile.cropArea": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "切り抜く範囲"
+          }
+        }
+      }
+    },
+    "meeting.profile.cropDone": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "決定"
+          }
+        }
+      }
+    },
+    "meeting.profile.cropHint": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ドラッグで位置、つまみで大きさ。丸の中がアイコンになります"
+          }
+        }
+      }
+    },
+    "meeting.profile.cropTitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アイコンの切り抜き"
+          }
+        }
+      }
+    },
+    "meeting.profile.cropZoom": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "大きさ"
+          }
+        }
+      }
+    },
+    "meeting.profile.name": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "名前"
+          }
+        }
+      }
+    },
+    "meeting.profile.nameHint": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全部の会議で、自分の発言にこの名前を出します（会議の画面・transcript.txt・Ask・MCP）。空なら「自分」。会議ごとの「話者に名前」には自分の欄は出ません。"
+          }
+        }
+      }
+    },
+    "meeting.profile.nameSaved": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "名前を保存しました（transcript.txt を %d 件書き直しました）"
+          }
+        }
+      }
+    },
+    "meeting.profile.section": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自分"
+          }
+        }
+      }
+    },
+    "meeting.profile.writeFailed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存できませんでした。会議の置き場に書けるか確かめてください"
           }
         }
       }

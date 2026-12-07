@@ -148,6 +148,19 @@ private func ids(_ value: JSONValue?, _ key: String = "id") -> [String] {
         #expect(refusal("search_meetings", ["query": .string("  ")]) == "query に探す語を渡してください")
     }
 
+    @Test func 自分の行は設定の自分の名前で返し自分の名前でも絞れる() throws {
+        var fixture = Fixture.standard()
+        fixture.summaries = fixture.summaries.map { summary in
+            var summary = summary
+            summary.meta.speakerNames.selfName = "清野"
+            return summary
+        }
+        let page = try call("get_transcript", ["meeting_id": .string("2026-12-01_100000")], fixture)
+        #expect(ids(page["lines"], "speaker") == ["清野", "佐藤", "佐藤"])
+        let mine = try call("get_transcript", ["meeting_id": .string("2026-12-01_100000"), "speaker": .string("清野")], fixture)
+        #expect(ids(mine["lines"], "text") == ["はじめます"])
+    }
+
     @Test func 文字起こしを番号と話者の名前付きで分けて返す() throws {
         let page = try call("get_transcript", ["meeting_id": .string("2026-12-01_100000"), "max_lines": .number(2)])
         #expect(page["source"]?.string == "final")

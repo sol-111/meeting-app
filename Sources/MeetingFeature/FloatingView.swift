@@ -148,7 +148,7 @@ struct FloatingRecordingView: View {
     }
 
     @ViewBuilder private var lines: some View {
-        let lines = FloatingSummary.lines(Array(store.utterances), partials: store.partials)
+        let lines = FloatingSummary.lines(Array(store.utterances), partials: store.partials, selfName: store.profile.displayName)
         VStack(alignment: .leading, spacing: 4) {
             if lines.isEmpty {
                 Text(store.phase == .stopping ? MeetingText.recordStopping.text : MeetingText.transcriptEmpty.text)

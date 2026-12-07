@@ -24,7 +24,8 @@
 | 機能 | 内容 |
 |---|---|
 | 会議の画面 | 左に文字起こし、右に Ask。同じ人の続けての発言はまとめて読みやすい幅で出す |
-| 話者 | 話者の札に話した割合。押すとその人の発言だけ。名前を付ける・まとめる・行ごとに替える |
+| 話者 | 話者の札に話した割合。押すとその人の発言だけ。相手に名前を付ける・まとめる・行ごとに替える。対面の話者は「これは自分」 |
+| 自分の名前とアイコン | 設定の「一般」の「自分」。全部の会議（前の会議も）の自分の発言に出す（画面・transcript.txt・Ask・MCP）。アイコンは丸く切り抜き、256×256 の JPEG（付帯情報なし）で保存。無ければ水色の初めのアイコン |
 | 自分の声 | 対面・会議室で、覚えた自分の声に近い話者に「自分」と付ける（Web 会議のたび・設定の 20 秒の読み上げで覚える。残すのは数だけ） |
 | 行を直す | 文を直す・話者を替える・戻す。元の記録は書き換えない |
 | 会議の中の検索 | 当たりに色を付けて「2 / 3」。⌘F・⌘G・Return で前後へ |
@@ -92,6 +93,7 @@ Claude Code で「先週の定例の決定事項をまとめて」のように�
 | `Meetings/<会議>/` のほかのファイル | アプリが使う記録（`meeting.json`・`transcript.jsonl`・`transcript.edits.json`・`voices.json`・`glossary-suggestions.json` など）。書き換えない |
 | `Meetings/glossary.json`・`glossary-ignored.json` | 用語の辞書・「今後出さない」語 |
 | `Meetings/voiceprints.json` | 覚えた自分の声（数だけ。声には戻せない） |
+| `Meetings/preferences.json` の `selfName`・`Meetings/profile/avatar.jpg` | 自分の名前・自分のアイコン |
 
 ## ビルド
 必要なもの: macOS 26.4 以降、Xcode 26.4.1（Swift 6.3.1）。Ask と誤りの候補を使うなら `claude`（Claude Code）。

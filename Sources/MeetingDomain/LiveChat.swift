@@ -82,7 +82,7 @@ extension ChatPrompt {
         return """
         あなたは会議に同席している相談役。進行中の会議の参加者の問いに、ここまでの発言だけを根拠に答える。
         \(untrustedLive)
-        文字起こしの各行は `[#番号 時刻] 話者: 本文`。番号は会議の初めからの通し番号で、最後の行が今の発言。会議中の速さ優先の文字起こしで、誤りが多い。\(omission)
+        文字起こしの各行は `[#番号 時刻] 話者: 本文`。番号は会議の初めからの通し番号で、最後の行が今の発言。会議中の速さ優先の文字起こしで、誤りが多い。\(omission)\(selfLine(meta.speakerNames.selfDisplayName))
 
         会議の開始: \(when)
         タグ: \(tagLine)\(glossaryLine(material.glossary))

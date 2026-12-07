@@ -25,6 +25,7 @@ public struct MeetingView: View {
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
         }
         .meetingToast(store, at: .list)
+        .selfProfile(store)
         .background(MeetingTheme.background)
         .foregroundStyle(MeetingTheme.text)
         .background(WindowSharingNone())

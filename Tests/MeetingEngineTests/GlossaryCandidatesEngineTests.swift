@@ -43,8 +43,9 @@ import TranscriptDomain
         var meta = try store.create(setup: MeetingSetup(scene: .web, tags: ["acme"]), at: clock.now.addingTimeInterval(-86_400))
         meta.endedAt = meta.startedAt.addingTimeInterval(600)
         meta.finalize = finalized ? .done : .pending
-        meta.speakerNames = SpeakerNames([.me: "清水"])
         try store.save(meta)
+        // 自分の名前は設定（全部の会議で共通）
+        try store.updatePreferences { $0.selfName = "清水" }
         let utterances = texts.enumerated().map { Utterance(speaker: .me, start: Double($0.offset * 60), end: Double($0.offset * 60 + 5), text: $0.element) }
         try store.write(Data(try utterances.map(TranscriptLog.line).joined(separator: "\n").utf8), to: meta.id, finalized ? .transcript : .liveTranscript)
         return meta
